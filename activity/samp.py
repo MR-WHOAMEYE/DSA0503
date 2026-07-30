@@ -1,12 +1,3 @@
-"""Create the Department Table (Parent Table) with attributes Department_ID
-INTEGER PRIMARY KEY, Department_Name TEXT 
-2. Create the Student Table (Child Table) with the following attributes:
-Student_ID INTEGER PRIMARY KEY,
-Name TEXT,
-Age INTEGER,
-Department_ID INTEGER,
-CGPA REAL,
-FOREIGN KEY (Department_ID) REFERENCES Department(Department_ID) """
 import sqlite3 as sl
 db=sl.connect('my-test.db')
 c=db.cursor()
