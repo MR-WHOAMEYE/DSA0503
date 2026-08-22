@@ -1,0 +1,51 @@
+product_id,product_name,category,unit_price,cost_price
+P001,Books Product 1,Books,347.76,144.68
+P002,Electronics Product 2,Electronics,180.09,78.51
+P003,Electronics Product 3,Electronics,430.83,233.25
+P004,Sports Product 4,Sports,218.46,131.19
+P005,Home & Kitchen Product 5,Home & Kitchen,23.05,13.65
+P006,Home & Kitchen Product 6,Home & Kitchen,315.73,139.97
+P007,Books Product 7,Books,340.19,200.73
+P008,Electronics Product 8,Electronics,153.61,80.1
+P009,Books Product 9,Books,259.75,140.12
+P010,Clothing Product 10,Clothing,168.7,108.04
+P011,Electronics Product 11,Electronics,396.4,198.1
+P012,Sports Product 12,Sports,19.74,8.77
+P013,Beauty Product 13,Beauty,250.2,165.64
+P014,Clothing Product 14,Clothing,415.48,192.63
+P015,Books Product 15,Books,144.36,70.48
+P016,Books Product 16,Books,302.43,185.08
+P017,Clothing Product 17,Clothing,51.76,31.32
+P018,Clothing Product 18,Clothing,44.07,28.21
+P019,Electronics Product 19,Electronics,477.71,217.43
+P020,Home & Kitchen Product 20,Home & Kitchen,424.98,214.91
+P021,Home & Kitchen Product 21,Home & Kitchen,214.45,93.88
+P022,Home & Kitchen Product 22,Home & Kitchen,112.09,63.03
+P023,Books Product 23,Books,324.01,158.04
+P024,Home & Kitchen Product 24,Home & Kitchen,333.63,202.41
+P025,Sports Product 25,Sports,494.97,198.04
+P026,Home & Kitchen Product 26,Home & Kitchen,361.48,151.06
+P027,Electronics Product 27,Electronics,164.48,87.14
+P028,Electronics Product 28,Electronics,464.19,319.11
+P029,Clothing Product 29,Clothing,141.54,94.44
+P030,Clothing Product 30,Clothing,440.16,307.32
+P031,Home & Kitchen Product 31,Home & Kitchen,159.79,83.9
+P032,Beauty Product 32,Beauty,165.51,68.52
+P033,Sports Product 33,Sports,253.37,124.6
+P034,Clothing Product 34,Clothing,464.7,280.09
+P035,Clothing Product 35,Clothing,237.38,104.58
+P036,Electronics Product 36,Electronics,474.26,232.38
+P037,Home & Kitchen Product 37,Home & Kitchen,81.37,33.92
+P038,Sports Product 38,Sports,298.79,162.09
+P039,Electronics Product 39,Electronics,285.03,131.88
+P040,Clothing Product 40,Clothing,54.17,23.15
+P041,Clothing Product 41,Clothing,346.66,181.43
+P042,Home & Kitchen Product 42,Home & Kitchen,337.21,170.42
+P043,Beauty Product 43,Beauty,443.87,249.12
+P044,Sports Product 44,Sports,402.91,251.7
+P045,Clothing Product 45,Clothing,205.4,89.1
+P046,Books Product 46,Books,26.65,16.99
+P047,Electronics Product 47,Electronics,306.29,124.93
+P048,Beauty Product 48,Beauty,39.3,20.94
+P049,Home & Kitchen Product 49,Home & Kitchen,68.81,39.65
+P050,Home & Kitchen Product 50,Home & Kitchen,75.97,52.2

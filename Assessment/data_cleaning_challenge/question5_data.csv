@@ -1,0 +1,11 @@
+Region,Country,SalesPerson,Product,SalesAmount,Currency,SalesDate,CustomerRating
+Asia,India,Raj Kumar,Laptop,50000,INR,10-01-2025,4
+Asia,India,Rajkumar,Laptop,55000,INR,10-01-2025,5
+Europe,Germany,Anna M,Laptop,1200,EUR,12-01-2025,4
+Europe,Germany,Anna M,Laptop,1200,EUR,12-01-2025,4
+North America,USA,John D,Laptop,1500,USD,01-15-2025,6
+Asia,India,Priya S,Mobile,NULL,INR,18-01-2025,3
+Europe,France,Pierre L,Ordinateur Portable,1300,EUR,20-01-2025,4
+Asia,India,Rahul P,Mobile,9999999,INR,25-01-2025,5
+UK,UK,David T,Laptop,1100,GBP,28-01-2025,2
+Asia,India,Priya S,Smartphone,35000,INR,30-01-2025,0

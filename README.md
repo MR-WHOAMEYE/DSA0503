@@ -18,6 +18,9 @@
 | **CO2** | AT-1: Database Design and Connectivity | `CO2-AT1.pdf` | ✅ Completed | [View](Assessment/CO2-AT1.pdf) |
 | **CO2** | AT-2: Schema Analysis and Viva Voce | `QP_CO2-AT-2.pdf` | ✅ Completed | [View](Assessment/QP_CO2-AT-2.pdf) |
 | **CO2** | AT-3: Debugging | `CO2_AT3_Debugging.pdf` | ✅ Completed | [View](Assessment/CO2_AT3_Debugging.pdf) |
+| **CO3** | AT-1: Data Cleaning Challenge | `CO3_AT1_Data Cleaning Challenge.pdf` | ✅ Completed | [View](Assessment/CO3_AT1_Data%20Cleaning%20Challenge.pdf) |
+| **CO3** | AT-3: Dataset Integration | `CO3_AT3_Dataset Integration.pdf` | ✅ Completed | [View](Assessment/CO3_AT3_Dataset%20Integration.pdf) |
+| **CO4** | AT-1: Case Study | `CO4_AT1_Case Study.pdf` | ✅ Completed | [View](Assessment/CO4_AT1_Case%20Study.pdf) |
 
 ---
 
@@ -82,10 +85,10 @@
 
 | Category | Total | Completed | Pending |
 |:--|:--:|:--:|:--:|
-| Assessment Submissions | 5 | 5 | 0 |
+| Assessment Submissions | 8 | 8 | 0 |
 | Lab Experiments | 40 | 10 | 30 |
 | Activity Practice | 3 | 3 | 0 |
-| Overall | 48 | 18 | 30 |
+| Overall | 51 | 21 | 30 |
 
 **Legend:** Completed | Pending | In Progress
 
@@ -96,33 +99,10 @@
 ```text
 DSA0503/
 ├── Assessment/
-│   ├── CO2-AT1.pdf
-│   ├── CO2_AT3_Debugging.pdf
-│   ├── QP-co1-at-2.pdf
-│   ├── QP-CO1-AT1.pdf
-│   └── QP_CO2-AT-2.pdf
 ├── Experiments/
-│   ├── alphabet_stock_data.csv
-│   ├── exp1-10.ipynb
-│   ├── exp1.py
-│   ├── exp2.py
-│   ├── exp3.py
-│   ├── exp4.py
-│   ├── exp5.py
-│   ├── exp6.py
-│   ├── exp7.py
-│   ├── exp8.py
-│   ├── exp9.py
-│   ├── exp10.py
-│   └── sales_data.csv
 ├── activity/
-│   ├── actpostgiss.ipynb
-│   ├── samp.ipynb
-│   └── samp.py
 ├── cinema.db
-├── my-test.db
-└── qp/
-    └── (virtual environment files)
+└── my-test.db
 ```
 
 ---
@@ -131,4 +111,4 @@ DSA0503/
 
 All submissions in this repository are original coursework and lab practice work prepared for DSA0503.
 
-<div align="right"><i>Last Updated: 06 August 2026</i></div>
+<div align="right"><i>Last Updated: 22 August 2026</i></div>

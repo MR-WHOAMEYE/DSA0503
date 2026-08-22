@@ -1,0 +1,1201 @@
+household_id,location,date,appliance_type,energy_consumption_kwh,peak_usage_kwh
+HH_0082,San Antonio,2024-01-01,Water Heater,7.93,9.89
+HH_0293,Houston,2024-01-01,Dishwasher,1.38,1.76
+HH_0109,Phoenix,2024-01-01,Television,3.22,2.23
+HH_0068,San Diego,2024-01-01,Water Heater,69.81,44.0
+HH_0256,Houston,2024-01-01,Air Conditioner,8.76,10.65
+HH_0110,Austin,2024-01-03,Refrigerator,3.79,4.71
+HH_0007,San Diego,2024-01-04,Refrigerator,3.26,3.93
+HH_0110,Los Angeles,2024-01-04,Television,0.3,0.37
+HH_0164,New York,2024-01-05,Computer,1.12,1.39
+HH_0038,Dallas,2024-01-05,Computer,0.48,0.51
+HH_0033,San Antonio,2024-01-06,Water Heater,6.57,8.82
+HH_0011,New York,2024-01-06,Microwave,0.37,0.5
+HH_0182,Phoenix,2024-01-07,Computer,12.66,7.71
+HH_0026,Houston,2024-01-08,Air Conditioner,18.17,23.62
+HH_0267,San Diego,2024-01-08,Dishwasher,3.44,3.99
+HH_0046,Los Angeles,2024-01-09,Washing Machine,0.53,0.59
+HH_0013,Austin,2024-01-09,Refrigerator,1.74,2.08
+HH_0219,New York,2024-01-09,Water Heater,3.73,4.57
+HH_0218,Austin,2024-01-10,Lighting,1.14,1.26
+HH_0282,Phoenix,2024-01-11,Television,0.75,0.94
+HH_0177,New York,2024-01-11,Water Heater,10.51,13.37
+HH_0219,Dallas,2024-01-13,Heater,12.76,20.27
+HH_0169,Los Angeles,2024-01-13,Computer,1.77,2.1
+HH_0089,Los Angeles,2024-01-13,Dishwasher,3.45,4.23
+HH_0287,Los Angeles,2024-01-13,Dishwasher,2.83,3.32
+HH_0227,Dallas,2024-01-13,Computer,1.48,1.62
+HH_0052,Houston,2024-01-14,Refrigerator,2.75,3.68
+HH_0163,Austin,2024-01-14,Heater,9.35,12.19
+HH_0031,Phoenix,2024-01-14,Heater,5.95,8.4
+HH_0290,Dallas,2024-01-15,Water Heater,7.1,8.49
+HH_0238,Los Angeles,2024-01-15,Dishwasher,2.07,2.64
+HH_0240,New York,2024-01-16,Television,0.85,1.09
+HH_0045,San Diego,2024-01-16,Computer,0.34,0.47
+HH_0135,Chicago,2024-01-16,Refrigerator,3.91,4.19
+HH_0069,Austin,2024-01-16,Computer,1.07,1.39
+HH_0077,Dallas,2024-01-16,Washing Machine,0.72,0.82
+HH_0076,Austin,2024-01-17,Heater,19.09,32.2
+HH_0158,Houston,2024-01-18,Computer,1.11,1.21
+HH_0081,Chicago,2024-01-19,Refrigerator,4.53,5.35
+HH_0197,Philadelphia,2024-01-20,Air Conditioner,26.58,30.09
+HH_0071,Houston,2024-01-20,Water Heater,10.46,12.61
+HH_0149,Los Angeles,2024-01-20,Computer,1.06,1.29
+HH_0169,Chicago,2024-01-20,Refrigerator,3.14,3.59
+HH_0012,Chicago,2024-01-21,Air Conditioner,30.35,35.47
+HH_0276,San Antonio,2024-01-21,Television,0.53,0.7
+HH_0193,San Diego,2024-01-23,Computer,1.61,1.79
+HH_0118,Dallas,2024-01-23,Heater,16.48,21.52
+HH_0032,Chicago,2024-01-24,Lighting,2.47,2.73
+HH_0199,Austin,2024-01-24,Television,0.45,0.49
+HH_0003,Chicago,2024-01-25,Television,1.24,1.44
+HH_0035,Dallas,2024-01-25,Television,0.23,0.26
+HH_0024,San Diego,2024-01-26,Computer,0.55,0.74
+HH_0211,San Antonio,2024-01-26,Lighting,0.97,1.14
+HH_0282,San Diego,2024-01-27,Heater,8.1,10.71
+HH_0112,Phoenix,2024-01-27,Computer,0.55,0.71
+HH_0142,Philadelphia,2024-01-27,Television,0.58,0.78
+HH_0117,Austin,2024-01-27,Heater,5.34,7.3
+HH_0181,Houston,2024-01-29,Washing Machine,1.03,1.09
+HH_0108,Los Angeles,2024-01-30,Water Heater,6.66,7.07
+HH_0132,New York,2024-01-30,Water Heater,15.6,21.19
+HH_0053,San Diego,2024-01-31,Dishwasher,2.31,2.87
+HH_0230,San Antonio,2024-02-01,Refrigerator,2.19,2.63
+HH_0239,New York,2024-02-01,Television,0.73,0.87
+HH_0133,Dallas,2024-02-01,Heater,10.01,15.84
+HH_0223,Dallas,2024-02-03,Heater,7.15,12.0
+HH_0118,Austin,2024-02-03,Air Conditioner,13.35,17.89
+HH_0201,Dallas,2024-02-04,Television,0.72,0.91
+HH_0197,Dallas,2024-02-05,Dishwasher,2.89,4.0
+HH_0217,Houston,2024-02-05,Dishwasher,2.15,2.96
+HH_0025,Houston,2024-02-06,Refrigerator,3.94,4.84
+HH_0159,Chicago,2024-02-07,Computer,0.9,1.12
+HH_0006,Chicago,2024-02-08,Washing Machine,1.53,1.98
+HH_0104,San Diego,2024-02-08,Washing Machine,1.42,1.65
+HH_0242,Houston,2024-02-08,Air Conditioner,21.74,24.9
+HH_0163,Houston,2024-02-10,Refrigerator,2.41,2.62
+HH_0169,Phoenix,2024-02-11,Water Heater,9.25,12.0
+HH_0004,Phoenix,2024-02-11,Dishwasher,1.24,1.42
+HH_0182,San Diego,2024-02-12,Lighting,0.52,0.69
+HH_0193,Los Angeles,2024-02-12,Refrigerator,4.97,6.74
+HH_0210,San Antonio,2024-02-12,Heater,8.69,13.24
+HH_0037,San Diego,2024-02-15,Lighting,1.5,1.68
+HH_0233,San Antonio,2024-02-15,Dishwasher,1.88,2.58
+HH_0147,San Diego,2024-02-16,Television,0.83,0.95
+HH_0109,New York,2024-02-16,Dishwasher,1.63,2.24
+HH_0038,Phoenix,2024-02-17,Water Heater,10.7,14.61
+HH_0220,Houston,2024-02-18,Water Heater,4.6,5.43
+HH_0299,Los Angeles,2024-02-18,Air Conditioner,25.68,32.82
+HH_0069,Phoenix,2024-02-18,Television,0.71,0.78
+HH_0269,Chicago,2024-02-18,Refrigerator,3.61,4.17
+HH_0026,Chicago,2024-02-19,Water Heater,8.37,8.86
+HH_0064,San Diego,2024-02-20,Lighting,2.82,3.0
+HH_0085,Dallas,2024-02-20,Air Conditioner,11.6,15.49
+HH_0187,Los Angeles,2024-02-21,Lighting,1.59,2.1
+HH_0100,Los Angeles,2024-02-21,Refrigerator,2.14,2.67
+HH_0256,Dallas,2024-02-22,Refrigerator,3.44,4.26
+HH_0113,Chicago,2024-02-22,Microwave,0.43,0.54
+HH_0121,Austin,2024-02-23,Refrigerator,8.04,13.25
+HH_0056,Houston,2024-02-23,Water Heater,9.49,10.92
+HH_0211,Austin,2024-02-24,Heater,9.06,12.6
+HH_0083,Phoenix,2024-02-25,Lighting,0.45,0.57
+HH_0097,Chicago,2024-02-26,Heater,5.06,7.81
+HH_0116,Dallas,2024-02-27,Lighting,2.44,2.64
+HH_0048,Dallas,2024-02-28,Dishwasher,1.42,1.84
+HH_0071,Dallas,2024-02-28,Microwave,0.81,0.86
+HH_0029,Phoenix,2024-02-29,Air Conditioner,9.46,10.05
+HH_0140,San Diego,2024-02-29,Washing Machine,1.62,2.03
+HH_0204,Chicago,2024-02-29,Microwave,1.88,2.23
+HH_0140,Austin,2024-03-01,Microwave,1.31,1.48
+HH_0027,Philadelphia,2024-03-01,Dishwasher,1.0,1.28
+HH_0233,New York,2024-03-01,Refrigerator,2.5,3.48
+HH_0286,San Diego,2024-03-03,Computer,0.68,0.81
+HH_0182,Austin,2024-03-04,Heater,8.93,10.79
+HH_0153,San Antonio,2024-03-05,Dishwasher,4.12,5.09
+HH_0257,Chicago,2024-03-05,Dishwasher,1.13,1.27
+HH_0145,San Antonio,2024-03-05,Refrigerator,2.73,3.08
+HH_0220,Chicago,2024-03-06,Computer,1.57,1.96
+HH_0181,Houston,2024-03-08,Television,0.87,1.18
+HH_0181,San Diego,2024-03-08,Lighting,2.19,2.31
+HH_0123,Houston,2024-03-08,Refrigerator,3.97,5.4
+HH_0028,Austin,2024-03-09,Television,0.4,0.43
+HH_0109,Philadelphia,2024-03-09,Television,0.9,1.03
+HH_0200,Phoenix,2024-03-10,Lighting,1.36,1.46
+HH_0167,New York,2024-03-11,Computer,1.27,1.34
+HH_0276,San Diego,2024-03-11,Water Heater,10.88,14.32
+HH_0246,Chicago,2024-03-11,Water Heater,61.66,53.86
+HH_0168,Austin,2024-03-12,Computer,6.42,3.67
+HH_0204,Houston,2024-03-13,Television,0.25,0.28
+HH_0058,Dallas,2024-03-13,Computer,1.28,1.73
+HH_0097,San Antonio,2024-03-14,Heater,5.26,5.98
+HH_0112,Dallas,2024-03-15,Television,0.4,0.52
+HH_0089,New York,2024-03-15,Lighting,2.2,2.35
+HH_0041,San Antonio,2024-03-15,Lighting,9.28,7.8
+HH_0053,Houston,2024-03-16,Refrigerator,4.88,6.76
+HH_0035,Austin,2024-03-16,Microwave,1.06,1.41
+HH_0097,Philadelphia,2024-03-17,Computer,1.06,1.17
+HH_0284,Los Angeles,2024-03-17,Television,0.31,0.33
+HH_0068,Houston,2024-03-17,Refrigerator,2.72,2.91
+HH_0256,Philadelphia,2024-03-18,Lighting,1.72,2.29
+HH_0106,San Diego,2024-03-19,Air Conditioner,15.94,21.39
+HH_0237,Los Angeles,2024-03-21,Heater,10.55,14.74
+HH_0271,Philadelphia,2024-03-21,Heater,11.85,13.44
+HH_0156,Phoenix,2024-03-21,Lighting,3.01,3.68
+HH_0159,Austin,2024-03-22,Refrigerator,3.29,4.15
+HH_0056,Dallas,2024-03-22,Television,1.04,1.4
+HH_0069,Phoenix,2024-03-23,Washing Machine,2.79,3.16
+HH_0107,Dallas,2024-03-24,Computer,1.14,1.33
+HH_0015,Philadelphia,2024-03-24,Refrigerator,2.5,3.03
+HH_0090,Houston,2024-03-24,Air Conditioner,15.36,17.88
+HH_0243,New York,2024-03-24,Water Heater,6.66,7.61
+HH_0025,San Antonio,2024-03-25,Water Heater,4.37,5.39
+HH_0177,Philadelphia,2024-03-25,Computer,6.27,11.88
+HH_0098,Chicago,2024-03-26,Computer,4.9,8.51
+HH_0154,Chicago,2024-03-27,Air Conditioner,22.56,25.87
+HH_0138,Austin,2024-03-27,Refrigerator,2.0,2.15
+HH_0146,New York,2024-03-27,Television,0.55,0.69
+HH_0267,Philadelphia,2024-03-28,Washing Machine,1.76,2.39
+HH_0003,Philadelphia,2024-03-28,Refrigerator,1.82,2.43
+HH_0055,Chicago,2024-03-28,Lighting,0.64,0.8
+HH_0295,Phoenix,2024-03-29,Washing Machine,2.07,2.72
+HH_0057,New York,2024-03-30,Computer,0.83,0.93
+HH_0109,Chicago,2024-03-30,Television,0.2,0.27
+HH_0007,Phoenix,2024-03-30,Television,0.26,0.32
+HH_0204,Dallas,2024-03-30,Washing Machine,2.2,2.82
+HH_0114,San Diego,2024-03-31,Microwave,1.15,1.6
+HH_0242,Houston,2024-03-31,Television,0.62,0.73
+HH_0102,Los Angeles,2024-04-01,Television,0.39,0.54
+HH_0141,Philadelphia,2024-04-02,Air Conditioner,14.38,17.65
+HH_0064,Philadelphia,2024-04-02,Washing Machine,1.25,1.58
+HH_0133,Houston,2024-04-02,Water Heater,5.3,6.03
+HH_0187,Houston,2024-04-02,Lighting,1.28,1.39
+HH_0061,Philadelphia,2024-04-04,Lighting,1.97,2.54
+HH_0297,Los Angeles,2024-04-05,Heater,15.43,18.81
+HH_0066,Phoenix,2024-04-05,Dishwasher,0.82,0.91
+HH_0150,Chicago,2024-04-06,Air Conditioner,22.45,26.41
+HH_0106,Los Angeles,2024-04-06,Microwave,0.61,0.72
+HH_0282,Houston,2024-04-06,Microwave,1.72,2.33
+HH_0035,San Antonio,2024-04-06,Dishwasher,1.07,1.13
+HH_0027,San Antonio,2024-04-06,Television,1.13,1.3
+HH_0200,San Antonio,2024-04-07,Water Heater,5.97,8.09
+HH_0093,San Diego,2024-04-08,Lighting,2.06,2.51
+HH_0185,Houston,2024-04-08,Heater,9.97,12.88
+HH_0023,Austin,2024-04-09,Dishwasher,1.18,1.63
+HH_0047,Dallas,2024-04-11,Water Heater,4.11,4.49
+HH_0250,Austin,2024-04-11,Water Heater,11.42,15.94
+HH_0233,Austin,2024-04-11,Heater,5.87,7.99
+HH_0019,Houston,2024-04-11,Dishwasher,1.25,1.34
+HH_0264,Phoenix,2024-04-12,Microwave,0.95,1.14
+HH_0077,Houston,2024-04-12,Dishwasher,1.46,1.56
+HH_0172,Dallas,2024-04-12,Water Heater,5.6,6.96
+HH_0155,Austin,2024-04-13,Refrigerator,4.1,5.24
+HH_0277,Chicago,2024-04-14,Water Heater,11.83,12.79
+HH_0240,Austin,2024-04-14,Heater,18.1,23.98
+HH_0136,Los Angeles,2024-04-15,Lighting,3.13,4.07
+HH_0101,Los Angeles,2024-04-15,Dishwasher,2.38,2.78
+HH_0006,San Diego,2024-04-15,Washing Machine,3.04,3.47
+HH_0153,Austin,2024-04-15,Computer,1.21,1.62
+HH_0133,Austin,2024-04-15,Heater,4.02,4.62
+HH_0072,Los Angeles,2024-04-16,Air Conditioner,9.19,11.04
+HH_0210,New York,2024-04-17,Dishwasher,2.32,2.76
+HH_0122,Philadelphia,2024-04-17,Heater,18.7,23.15
+HH_0203,San Diego,2024-04-19,Water Heater,9.81,13.4
+HH_0062,Austin,2024-04-20,Television,0.81,1.11
+HH_0085,Philadelphia,2024-04-20,Lighting,0.76,0.89
+HH_0149,Houston,2024-04-20,Air Conditioner,22.38,27.5
+HH_0273,Houston,2024-04-20,Television,0.73,1.0
+HH_0092,San Diego,2024-04-20,Washing Machine,2.68,3.48
+HH_0135,Dallas,2024-04-21,Heater,13.2,16.9
+HH_0206,Philadelphia,2024-04-21,Washing Machine,0.8,1.08
+HH_0228,Chicago,2024-04-21,Water Heater,6.64,6.98
+HH_0051,Phoenix,2024-04-22,Refrigerator,2.84,3.62
+HH_0194,Philadelphia,2024-04-23,Air Conditioner,22.79,30.63
+HH_0056,New York,2024-04-23,Lighting,1.14,1.44
+HH_0195,Philadelphia,2024-04-23,Air Conditioner,31.29,38.47
+HH_0271,San Diego,2024-04-23,Heater,11.99,16.38
+HH_0072,Houston,2024-04-24,Computer,0.39,0.52
+HH_0288,San Diego,2024-04-25,Lighting,3.55,4.28
+HH_0117,San Diego,2024-04-25,Dishwasher,1.71,2.35
+HH_0089,Philadelphia,2024-04-25,Heater,16.54,17.73
+HH_0181,Chicago,2024-04-25,Air Conditioner,14.7,20.53
+HH_0163,Dallas,2024-04-25,Lighting,26.57,21.55
+HH_0214,Philadelphia,2024-04-26,Microwave,1.05,1.45
+HH_0139,San Antonio,2024-04-26,Refrigerator,2.48,3.33
+HH_0266,Los Angeles,2024-04-27,Washing Machine,0.91,1.1
+HH_0274,San Antonio,2024-04-27,Refrigerator,5.57,7.15
+HH_0284,Dallas,2024-04-27,Air Conditioner,16.13,18.81
+HH_0144,San Antonio,2024-04-28,Lighting,2.09,2.8
+HH_0113,Dallas,2024-04-29,Air Conditioner,17.73,22.57
+HH_0193,Philadelphia,2024-04-29,Dishwasher,1.89,2.49
+HH_0003,Chicago,2024-04-29,Heater,7.31,8.52
+HH_0160,Philadelphia,2024-04-29,Heater,8.38,11.14
+HH_0003,Philadelphia,2024-04-30,Refrigerator,1.71,1.98
+HH_0198,Los Angeles,2024-04-30,Dishwasher,1.01,1.39
+HH_0173,Los Angeles,2024-05-02,Washing Machine,0.95,1.13
+HH_0295,Austin,2024-05-02,Computer,0.9,1.1
+HH_0258,Houston,2024-05-04,Heater,23.84,33.34
+HH_0133,San Diego,2024-05-06,Microwave,1.52,1.66
+HH_0041,Philadelphia,2024-05-06,Microwave,1.5,2.03
+HH_0229,Austin,2024-05-06,Microwave,0.73,0.91
+HH_0259,Austin,2024-05-07,Lighting,1.47,1.88
+HH_0184,San Diego,2024-05-07,Water Heater,9.03,10.08
+HH_0207,New York,2024-05-08,Dishwasher,2.15,2.67
+HH_0253,Philadelphia,2024-05-08,Television,0.44,0.61
+HH_0237,Austin,2024-05-08,Computer,1.27,1.63
+HH_0182,San Diego,2024-05-09,Microwave,0.94,1.23
+HH_0219,Dallas,2024-05-09,Microwave,1.65,2.25
+HH_0019,Dallas,2024-05-09,Air Conditioner,24.35,30.28
+HH_0009,Chicago,2024-05-09,Dishwasher,3.12,3.32
+HH_0073,Houston,2024-05-09,Computer,0.86,0.92
+HH_0139,Los Angeles,2024-05-11,Microwave,0.74,0.86
+HH_0054,New York,2024-05-11,Refrigerator,1.94,2.24
+HH_0276,Dallas,2024-05-11,Washing Machine,3.04,5.95
+HH_0033,San Antonio,2024-05-12,Heater,6.28,6.99
+HH_0180,Dallas,2024-05-12,Computer,1.41,1.87
+HH_0002,New York,2024-05-14,Refrigerator,3.05,3.71
+HH_0012,Houston,2024-05-14,Air Conditioner,16.14,19.67
+HH_0249,Houston,2024-05-14,Dishwasher,3.19,3.84
+HH_0275,Dallas,2024-05-15,Dishwasher,2.62,2.84
+HH_0194,Chicago,2024-05-15,Heater,21.03,25.99
+HH_0231,San Antonio,2024-05-15,Refrigerator,2.27,3.04
+HH_0040,San Diego,2024-05-15,Television,0.98,1.26
+HH_0057,New York,2024-05-15,Washing Machine,1.5,1.81
+HH_0112,Houston,2024-05-16,Lighting,2.18,2.8
+HH_0123,Philadelphia,2024-05-17,Computer,1.48,1.82
+HH_0134,Los Angeles,2024-05-18,Washing Machine,2.36,3.27
+HH_0215,San Diego,2024-05-18,Heater,5.43,5.85
+HH_0237,Houston,2024-05-19,Microwave,0.82,1.08
+HH_0278,Phoenix,2024-05-20,Washing Machine,1.71,2.24
+HH_0162,Houston,2024-05-20,Television,0.7,0.8
+HH_0278,Los Angeles,2024-05-21,Dishwasher,2.58,2.72
+HH_0208,San Diego,2024-05-21,Lighting,1.8,2.04
+HH_0065,San Antonio,2024-05-22,Refrigerator,23.09,12.26
+HH_0128,Dallas,2024-05-22,Dishwasher,2.11,2.39
+HH_0142,Chicago,2024-05-22,Computer,1.02,1.2
+HH_0298,Chicago,2024-05-23,Computer,2.01,2.74
+HH_0225,San Diego,2024-05-25,Washing Machine,0.86,1.15
+HH_0087,Chicago,2024-05-25,Washing Machine,2.53,3.28
+HH_0156,New York,2024-05-26,Heater,10.32,12.09
+HH_0200,Austin,2024-05-26,Washing Machine,1.36,1.85
+HH_0070,Houston,2024-05-27,Water Heater,3.02,4.22
+HH_0274,Chicago,2024-05-28,Heater,16.15,18.32
+HH_0100,San Antonio,2024-05-29,Computer,0.83,1.14
+HH_0076,Dallas,2024-05-31,Microwave,0.69,0.79
+HH_0281,Chicago,2024-05-31,Computer,1.34,1.8
+HH_0233,Austin,2024-06-03,Microwave,0.64,0.82
+HH_0030,Philadelphia,2024-06-04,Water Heater,9.66,11.26
+HH_0020,Philadelphia,2024-06-04,Washing Machine,0.58,0.69
+HH_0259,Chicago,2024-06-04,Television,0.38,0.42
+HH_0285,Austin,2024-06-05,Microwave,1.26,1.62
+HH_0289,San Diego,2024-06-06,Refrigerator,3.5,3.78
+HH_0269,Austin,2024-06-07,Dishwasher,3.52,4.13
+HH_0079,Houston,2024-06-07,Lighting,1.08,1.39
+HH_0293,Chicago,2024-06-08,Computer,1.49,1.57
+HH_0041,Phoenix,2024-06-08,Heater,16.27,18.52
+HH_0039,Philadelphia,2024-06-09,Dishwasher,2.19,2.58
+HH_0291,San Diego,2024-06-09,Water Heater,6.21,7.0
+HH_0270,Chicago,2024-06-10,Computer,1.4,1.57
+HH_0256,San Diego,2024-06-10,Water Heater,13.43,16.03
+HH_0081,San Antonio,2024-06-10,Heater,6.73,8.35
+HH_0223,Austin,2024-06-11,Microwave,1.55,2.01
+HH_0094,Dallas,2024-06-12,Water Heater,3.98,4.28
+HH_0035,New York,2024-06-13,Refrigerator,3.45,4.08
+HH_0224,San Antonio,2024-06-14,Dishwasher,2.27,3.04
+HH_0209,San Antonio,2024-06-14,Air Conditioner,15.09,20.21
+HH_0060,Houston,2024-06-17,Water Heater,28.83,23.96
+HH_0057,Los Angeles,2024-06-17,Heater,13.63,16.58
+HH_0298,Los Angeles,2024-06-18,Water Heater,5.67,6.82
+HH_0037,Philadelphia,2024-06-18,Water Heater,7.08,8.66
+HH_0178,Phoenix,2024-06-19,Heater,11.76,13.82
+HH_0182,New York,2024-06-19,Microwave,0.38,0.43
+HH_0142,San Antonio,2024-06-19,Computer,1.42,1.55
+HH_0013,Los Angeles,2024-06-19,Refrigerator,2.18,2.62
+HH_0221,San Antonio,2024-06-19,Refrigerator,3.41,3.91
+HH_0001,Philadelphia,2024-06-20,Computer,1.12,1.54
+HH_0249,Chicago,2024-06-20,Refrigerator,2.49,3.07
+HH_0244,Austin,2024-06-21,Water Heater,11.47,13.47
+HH_0247,Chicago,2024-06-21,Television,0.5,0.7
+HH_0022,San Antonio,2024-06-21,Lighting,0.48,0.61
+HH_0090,Austin,2024-06-22,Heater,9.34,11.87
+HH_0229,San Diego,2024-06-24,Air Conditioner,12.14,18.18
+HH_0241,Los Angeles,2024-06-24,Air Conditioner,28.03,44.96
+HH_0194,San Diego,2024-06-27,Lighting,0.8,1.09
+HH_0086,Chicago,2024-06-27,Microwave,1.16,1.48
+HH_0114,San Antonio,2024-06-27,Washing Machine,0.59,0.63
+HH_0166,Austin,2024-06-27,Refrigerator,2.6,3.06
+HH_0279,Los Angeles,2024-06-28,Water Heater,8.06,10.31
+HH_0195,Chicago,2024-06-30,Dishwasher,3.13,3.53
+HH_0287,Phoenix,2024-06-30,Refrigerator,4.85,5.26
+HH_0105,Los Angeles,2024-06-30,Washing Machine,1.88,2.23
+HH_0233,San Antonio,2024-06-30,Television,0.93,0.98
+HH_0271,New York,2024-07-01,Lighting,0.73,0.92
+HH_0290,Los Angeles,2024-07-03,Lighting,0.98,1.05
+HH_0236,Houston,2024-07-03,Dishwasher,2.24,3.1
+HH_0146,New York,2024-07-04,Dishwasher,3.39,4.09
+HH_0229,San Diego,2024-07-04,Dishwasher,3.2,3.57
+HH_0232,San Diego,2024-07-06,Microwave,0.38,0.41
+HH_0159,Chicago,2024-07-07,Water Heater,8.81,10.11
+HH_0178,San Diego,2024-07-07,Washing Machine,2.63,2.86
+HH_0096,San Diego,2024-07-08,Computer,0.88,0.94
+HH_0040,Phoenix,2024-07-09,Air Conditioner,25.31,37.44
+HH_0032,Los Angeles,2024-07-09,Lighting,0.6,0.83
+HH_0206,Phoenix,2024-07-09,Microwave,0.49,0.65
+HH_0042,Los Angeles,2024-07-12,Television,0.54,0.75
+HH_0007,Philadelphia,2024-07-12,Computer,0.99,1.32
+HH_0228,Chicago,2024-07-13,Lighting,3.66,4.71
+HH_0180,San Antonio,2024-07-14,Dishwasher,3.01,3.72
+HH_0225,Houston,2024-07-14,Refrigerator,3.53,4.37
+HH_0154,San Antonio,2024-07-15,Computer,1.7,1.97
+HH_0184,San Antonio,2024-07-16,Computer,0.37,0.42
+HH_0008,Los Angeles,2024-07-17,Television,1.12,1.25
+HH_0235,Phoenix,2024-07-17,Dishwasher,1.14,1.4
+HH_0104,Philadelphia,2024-07-18,Air Conditioner,103.86,135.26
+HH_0248,San Antonio,2024-07-19,Heater,16.03,21.09
+HH_0247,Phoenix,2024-07-19,Computer,1.12,1.33
+HH_0038,Chicago,2024-07-20,Television,0.54,0.74
+HH_0203,Dallas,2024-07-20,Water Heater,10.54,13.24
+HH_0149,Philadelphia,2024-07-21,Microwave,0.61,0.84
+HH_0299,Los Angeles,2024-07-21,Lighting,2.72,3.05
+HH_0069,San Diego,2024-07-22,Computer,1.12,1.52
+HH_0289,New York,2024-07-22,Dishwasher,1.52,1.77
+HH_0186,San Diego,2024-07-22,Dishwasher,7.05,12.16
+HH_0125,New York,2024-07-22,Air Conditioner,13.15,18.26
+HH_0284,Chicago,2024-07-23,Water Heater,7.0,8.77
+HH_0036,Houston,2024-07-24,Heater,17.5,20.37
+HH_0037,Chicago,2024-07-24,Refrigerator,2.33,2.59
+HH_0116,San Diego,2024-07-25,Lighting,1.58,1.98
+HH_0119,Dallas,2024-07-25,Lighting,2.13,2.39
+HH_0039,Dallas,2024-07-25,Washing Machine,2.55,2.78
+HH_0047,Los Angeles,2024-07-25,Washing Machine,0.66,0.75
+HH_0287,Dallas,2024-07-26,Computer,0.76,0.99
+HH_0141,Philadelphia,2024-07-26,Water Heater,15.01,15.91
+HH_0040,Philadelphia,2024-07-27,Dishwasher,1.47,1.61
+HH_0077,Los Angeles,2024-07-27,Air Conditioner,11.18,17.13
+HH_0141,Dallas,2024-07-27,Refrigerator,2.63,3.07
+HH_0182,Dallas,2024-07-28,Microwave,1.14,1.58
+HH_0040,Philadelphia,2024-07-28,Television,0.42,0.58
+HH_0166,San Antonio,2024-07-28,Computer,0.69,0.73
+HH_0084,Chicago,2024-07-28,Washing Machine,2.01,2.75
+HH_0119,Chicago,2024-07-30,Microwave,0.23,0.29
+HH_0028,Los Angeles,2024-07-30,Refrigerator,3.12,3.9
+HH_0060,Chicago,2024-07-30,Washing Machine,2.15,2.46
+HH_0118,Dallas,2024-07-30,Washing Machine,2.31,2.96
+HH_0080,Philadelphia,2024-07-31,Microwave,0.86,0.99
+HH_0215,New York,2024-08-01,Refrigerator,1.76,2.38
+HH_0066,Austin,2024-08-01,Dishwasher,2.68,3.56
+HH_0220,Los Angeles,2024-08-02,Microwave,1.02,1.25
+HH_0050,Philadelphia,2024-08-03,Dishwasher,3.82,5.21
+HH_0040,New York,2024-08-03,Heater,12.88,17.49
+HH_0111,Dallas,2024-08-04,Television,0.8,0.92
+HH_0126,Dallas,2024-08-04,Lighting,0.69,0.88
+HH_0128,Chicago,2024-08-05,Microwave,0.51,0.69
+HH_0193,San Antonio,2024-08-05,Computer,0.76,1.02
+HH_0107,Los Angeles,2024-08-05,Water Heater,8.19,10.01
+HH_0132,Los Angeles,2024-08-06,Lighting,2.87,3.6
+HH_0105,Dallas,2024-08-06,Lighting,2.1,2.63
+HH_0216,Austin,2024-08-07,Washing Machine,2.42,2.83
+HH_0279,Philadelphia,2024-08-07,Heater,7.33,7.96
+HH_0044,San Antonio,2024-08-07,Water Heater,9.73,12.64
+HH_0230,New York,2024-08-07,Dishwasher,10.39,8.39
+HH_0263,Dallas,2024-08-07,Heater,18.04,21.87
+HH_0207,New York,2024-08-08,Water Heater,4.32,5.84
+HH_0021,Philadelphia,2024-08-09,Lighting,0.81,0.94
+HH_0239,Chicago,2024-08-09,Heater,13.82,19.27
+HH_0281,Philadelphia,2024-08-11,Television,0.54,0.61
+HH_0288,Houston,2024-08-12,Washing Machine,2.79,3.42
+HH_0018,Chicago,2024-08-12,Lighting,1.05,1.4
+HH_0263,Phoenix,2024-08-12,Refrigerator,3.14,3.85
+HH_0001,San Diego,2024-08-13,Computer,0.79,0.88
+HH_0043,Dallas,2024-08-14,Television,0.96,1.22
+HH_0022,San Antonio,2024-08-14,Washing Machine,9.98,12.51
+HH_0070,San Antonio,2024-08-15,Dishwasher,2.58,3.4
+HH_0094,Philadelphia,2024-08-15,Heater,15.87,16.72
+HH_0282,Philadelphia,2024-08-15,Microwave,0.71,0.82
+HH_0028,Los Angeles,2024-08-16,Washing Machine,1.98,2.18
+HH_0027,Phoenix,2024-08-17,Lighting,1.31,1.64
+HH_0218,Phoenix,2024-08-17,Dishwasher,3.62,4.9
+HH_0010,Austin,2024-08-17,Television,0.69,0.85
+HH_0081,New York,2024-08-17,Washing Machine,1.47,1.85
+HH_0120,San Antonio,2024-08-18,Heater,9.79,12.29
+HH_0033,Los Angeles,2024-08-18,Water Heater,4.81,6.3
+HH_0179,San Diego,2024-08-19,Water Heater,3.3,3.52
+HH_0043,San Antonio,2024-08-19,Microwave,0.67,0.75
+HH_0265,Philadelphia,2024-08-19,Refrigerator,2.09,2.42
+HH_0119,San Antonio,2024-08-20,Air Conditioner,15.33,24.06
+HH_0262,Chicago,2024-08-21,Refrigerator,1.27,1.65
+HH_0146,Dallas,2024-08-21,Washing Machine,0.37,0.43
+HH_0090,Philadelphia,2024-08-21,Water Heater,7.69,8.11
+HH_0245,Dallas,2024-08-21,Water Heater,12.6,13.85
+HH_0201,Philadelphia,2024-08-22,Heater,15.44,18.9
+HH_0271,New York,2024-08-23,Refrigerator,2.62,3.32
+HH_0023,San Antonio,2024-08-24,Refrigerator,3.0,3.87
+HH_0104,Dallas,2024-08-24,Lighting,1.83,2.1
+HH_0274,New York,2024-08-24,Heater,67.51,65.05
+HH_0142,Philadelphia,2024-08-25,Air Conditioner,11.46,19.01
+HH_0244,Chicago,2024-08-25,Refrigerator,2.7,3.01
+HH_0194,Houston,2024-08-26,Air Conditioner,16.88,28.13
+HH_0106,Philadelphia,2024-08-26,Refrigerator,2.09,2.43
+HH_0060,New York,2024-08-26,Air Conditioner,18.03,32.11
+HH_0042,Chicago,2024-08-28,Computer,0.97,1.29
+HH_0192,Houston,2024-08-28,Computer,0.56,0.76
+HH_0204,New York,2024-08-28,Water Heater,7.46,8.77
+HH_0047,Los Angeles,2024-08-29,Heater,10.02,10.78
+HH_0227,San Antonio,2024-08-30,Lighting,1.5,1.62
+HH_0222,Los Angeles,2024-08-31,Dishwasher,2.36,2.74
+HH_0189,Los Angeles,2024-09-02,Washing Machine,1.16,1.34
+HH_0280,Chicago,2024-09-05,Microwave,0.51,0.58
+HH_0013,Dallas,2024-09-05,Refrigerator,2.42,3.07
+HH_0146,Houston,2024-09-05,Air Conditioner,19.79,33.98
+HH_0096,Dallas,2024-09-06,Television,1.26,1.65
+HH_0228,San Diego,2024-09-06,Television,0.95,1.27
+HH_0241,New York,2024-09-07,Water Heater,13.58,16.56
+HH_0083,Philadelphia,2024-09-07,Computer,1.42,1.53
+HH_0159,Los Angeles,2024-09-07,Air Conditioner,20.56,32.07
+HH_0070,Dallas,2024-09-08,Television,0.91,1.17
+HH_0168,Houston,2024-09-08,Refrigerator,2.49,2.8
+HH_0055,Houston,2024-09-08,Washing Machine,1.1,1.25
+HH_0120,San Antonio,2024-09-09,Air Conditioner,16.19,25.64
+HH_0051,San Diego,2024-09-09,Heater,6.43,8.84
+HH_0229,San Antonio,2024-09-10,Refrigerator,2.46,3.07
+HH_0263,San Diego,2024-09-11,Washing Machine,1.61,1.81
+HH_0220,Dallas,2024-09-11,Heater,8.1,9.82
+HH_0032,Phoenix,2024-09-12,Computer,1.15,1.24
+HH_0221,Houston,2024-09-12,Microwave,0.8,0.97
+HH_0017,Phoenix,2024-09-12,Microwave,1.04,1.18
+HH_0131,New York,2024-09-13,Water Heater,13.44,15.44
+HH_0235,Philadelphia,2024-09-13,Microwave,1.02,1.17
+HH_0009,Dallas,2024-09-14,Water Heater,4.15,5.6
+HH_0172,Philadelphia,2024-09-15,Refrigerator,1.98,2.23
+HH_0255,New York,2024-09-15,Lighting,2.55,3.43
+HH_0116,Chicago,2024-09-16,Microwave,3.87,9.39
+HH_0274,Phoenix,2024-09-16,Washing Machine,1.76,2.4
+HH_0001,San Diego,2024-09-16,Television,0.81,1.03
+HH_0293,Chicago,2024-09-17,Television,0.49,0.65
+HH_0234,Chicago,2024-09-18,Refrigerator,3.68,4.24
+HH_0048,Los Angeles,2024-09-18,Refrigerator,3.05,3.85
+HH_0106,Houston,2024-09-18,Washing Machine,2.33,2.64
+HH_0196,San Antonio,2024-09-20,Dishwasher,1.84,2.37
+HH_0103,New York,2024-09-20,Heater,14.41,18.47
+HH_0230,Los Angeles,2024-09-20,Refrigerator,2.56,2.72
+HH_0141,Austin,2024-09-21,Television,0.7,0.8
+HH_0185,San Diego,2024-09-22,Water Heater,8.44,11.55
+HH_0074,Austin,2024-09-22,Computer,1.23,1.37
+HH_0208,Phoenix,2024-09-22,Refrigerator,1.77,1.89
+HH_0195,Chicago,2024-09-23,Microwave,0.95,1.11
+HH_0262,San Diego,2024-09-23,Washing Machine,1.49,1.91
+HH_0143,Austin,2024-09-23,Dishwasher,1.53,2.08
+HH_0209,Houston,2024-09-23,Heater,16.75,20.56
+HH_0064,Phoenix,2024-09-23,Refrigerator,3.61,4.44
+HH_0112,Chicago,2024-09-24,Dishwasher,2.89,3.04
+HH_0062,Los Angeles,2024-09-24,Computer,1.29,1.77
+HH_0025,Los Angeles,2024-09-24,Water Heater,13.35,15.41
+HH_0269,San Diego,2024-09-24,Lighting,2.21,3.08
+HH_0123,Houston,2024-09-25,Air Conditioner,23.16,40.42
+HH_0281,San Diego,2024-09-26,Lighting,0.5,0.67
+HH_0003,Dallas,2024-09-26,Computer,0.68,0.81
+HH_0178,Phoenix,2024-09-27,Dishwasher,1.78,2.12
+HH_0021,Dallas,2024-09-28,Computer,0.58,0.81
+HH_0148,Philadelphia,2024-09-28,Dishwasher,1.1,1.23
+HH_0084,San Diego,2024-09-29,Computer,0.65,0.8
+HH_0116,Los Angeles,2024-09-29,Refrigerator,1.42,1.98
+HH_0232,San Diego,2024-09-29,Microwave,1.54,2.14
+HH_0016,San Antonio,2024-09-30,Heater,11.97,13.26
+HH_0183,San Diego,2024-09-30,Dishwasher,1.81,2.1
+HH_0095,Dallas,2024-10-01,Lighting,2.43,2.75
+HH_0179,Phoenix,2024-10-02,Computer,0.61,0.78
+HH_0047,San Antonio,2024-10-02,Water Heater,6.96,9.13
+HH_0234,San Antonio,2024-10-03,Water Heater,5.49,6.38
+HH_0008,San Antonio,2024-10-03,Television,0.6,0.81
+HH_0103,Phoenix,2024-10-04,Air Conditioner,9.71,11.43
+HH_0044,Philadelphia,2024-10-04,Television,0.5,0.64
+HH_0192,San Diego,2024-10-04,Dishwasher,1.3,1.47
+HH_0153,Phoenix,2024-10-05,Air Conditioner,16.44,19.18
+HH_0154,San Diego,2024-10-05,Water Heater,6.19,7.52
+HH_0089,Austin,2024-10-05,Lighting,2.94,3.43
+HH_0213,New York,2024-10-05,Water Heater,8.05,9.72
+HH_0155,Phoenix,2024-10-07,Dishwasher,2.67,3.47
+HH_0019,San Antonio,2024-10-07,Dishwasher,2.36,2.57
+HH_0004,Los Angeles,2024-10-07,Lighting,2.22,2.43
+HH_0258,Phoenix,2024-10-08,Computer,1.06,1.43
+HH_0118,San Antonio,2024-10-08,Heater,11.75,13.88
+HH_0258,Phoenix,2024-10-09,Television,0.42,0.53
+HH_0079,Philadelphia,2024-10-09,Water Heater,8.01,9.05
+HH_0164,Houston,2024-10-10,Water Heater,8.02,8.83
+HH_0150,Dallas,2024-10-11,Television,0.36,0.39
+HH_0026,Los Angeles,2024-10-11,Refrigerator,15.31,18.13
+HH_0191,Philadelphia,2024-10-12,Computer,1.21,1.37
+HH_0153,Austin,2024-10-13,Air Conditioner,17.99,24.46
+HH_0225,Chicago,2024-10-13,Heater,9.47,12.62
+HH_0244,Philadelphia,2024-10-14,Water Heater,10.38,13.41
+HH_0276,Philadelphia,2024-10-14,Lighting,1.33,1.61
+HH_0030,San Antonio,2024-10-14,Computer,1.5,1.9
+HH_0009,San Antonio,2024-10-15,Air Conditioner,25.18,31.38
+HH_0002,New York,2024-10-16,Television,1.25,1.47
+HH_0067,Houston,2024-10-16,Air Conditioner,21.52,28.83
+HH_0288,Philadelphia,2024-10-17,Lighting,3.64,4.31
+HH_0189,Chicago,2024-10-18,Lighting,0.66,0.91
+HH_0033,Phoenix,2024-10-18,Water Heater,5.11,6.69
+HH_0138,Los Angeles,2024-10-19,Washing Machine,0.62,0.77
+HH_0288,Philadelphia,2024-10-19,Dishwasher,2.01,2.52
+HH_0069,San Antonio,2024-10-19,Microwave,1.06,1.37
+HH_0172,Phoenix,2024-10-20,Air Conditioner,11.17,11.93
+HH_0287,Phoenix,2024-10-22,Dishwasher,11.97,15.3
+HH_0202,San Antonio,2024-10-23,Microwave,0.76,0.82
+HH_0299,San Diego,2024-10-23,Dishwasher,3.54,3.77
+HH_0008,Houston,2024-10-24,Computer,1.81,2.0
+HH_0158,Chicago,2024-10-25,Dishwasher,1.84,2.14
+HH_0240,Chicago,2024-10-25,Dishwasher,3.55,4.07
+HH_0218,Chicago,2024-10-25,Television,0.99,1.37
+HH_0038,New York,2024-10-26,Television,0.21,0.22
+HH_0098,Dallas,2024-10-27,Air Conditioner,12.64,15.19
+HH_0012,San Antonio,2024-10-27,Water Heater,2.97,3.68
+HH_0294,Austin,2024-10-28,Dishwasher,3.39,4.39
+HH_0122,Houston,2024-10-30,Air Conditioner,14.01,17.19
+HH_0154,San Antonio,2024-10-30,Refrigerator,3.0,3.72
+HH_0194,Philadelphia,2024-10-31,Microwave,0.62,0.72
+HH_0155,Austin,2024-10-31,Television,0.47,0.6
+HH_0004,San Antonio,2024-11-01,Dishwasher,1.04,1.13
+HH_0177,Austin,2024-11-03,Computer,0.78,1.08
+HH_0096,Austin,2024-11-03,Lighting,2.45,2.79
+HH_0178,San Diego,2024-11-03,Water Heater,6.53,8.12
+HH_0146,Los Angeles,2024-11-04,Air Conditioner,12.59,14.06
+HH_0129,Chicago,2024-11-04,Water Heater,9.28,9.86
+HH_0198,San Diego,2024-11-04,Air Conditioner,15.23,20.54
+HH_0175,New York,2024-11-05,Heater,12.98,17.78
+HH_0122,San Antonio,2024-11-06,Washing Machine,0.74,0.92
+HH_0156,Houston,2024-11-06,Washing Machine,0.96,1.27
+HH_0073,Los Angeles,2024-11-09,Heater,13.74,15.3
+HH_0142,Dallas,2024-11-09,Microwave,0.85,1.02
+HH_0175,San Antonio,2024-11-10,Television,0.72,0.78
+HH_0104,Houston,2024-11-16,Water Heater,6.97,8.33
+HH_0192,New York,2024-11-18,Washing Machine,2.56,2.71
+HH_0170,Philadelphia,2024-11-18,Microwave,1.14,1.24
+HH_0194,Houston,2024-11-18,Refrigerator,3.95,5.12
+HH_0015,Houston,2024-11-20,Air Conditioner,14.78,16.07
+HH_0163,Chicago,2024-11-22,Microwave,0.81,0.91
+HH_0063,San Diego,2024-11-22,Air Conditioner,13.52,17.87
+HH_0116,San Antonio,2024-11-23,Refrigerator,2.8,3.42
+HH_0174,Dallas,2024-11-23,Washing Machine,1.59,1.91
+HH_0226,San Diego,2024-11-23,Heater,22.19,27.74
+HH_0273,San Diego,2024-11-23,Dishwasher,1.44,1.73
+HH_0231,Phoenix,2024-11-24,Water Heater,9.02,10.04
+HH_0273,Houston,2024-11-25,Television,0.46,0.53
+HH_0210,New York,2024-11-25,Water Heater,7.12,8.85
+HH_0235,New York,2024-11-26,Air Conditioner,18.94,22.78
+HH_0009,San Antonio,2024-11-26,Refrigerator,4.2,5.67
+HH_0117,Phoenix,2024-11-26,Computer,3.62,3.4
+HH_0018,Los Angeles,2024-11-27,Dishwasher,3.23,3.66
+HH_0205,Phoenix,2024-11-28,Computer,1.35,1.69
+HH_0233,Austin,2024-11-29,Dishwasher,3.46,4.49
+HH_0249,Philadelphia,2024-11-30,Air Conditioner,15.4,17.94
+HH_0021,San Antonio,2024-12-01,Computer,0.8,0.93
+HH_0189,Houston,2024-12-01,Lighting,1.18,1.64
+HH_0247,Chicago,2024-12-02,Microwave,0.48,0.56
+HH_0072,Austin,2024-12-02,Water Heater,7.47,8.09
+HH_0150,Austin,2024-12-02,Water Heater,8.5,9.43
+HH_0197,Phoenix,2024-12-04,Dishwasher,3.12,3.85
+HH_0276,Los Angeles,2024-12-05,Water Heater,11.75,13.37
+HH_0140,Philadelphia,2024-12-05,Heater,9.01,14.23
+HH_0212,Chicago,2024-12-07,Washing Machine,1.21,1.35
+HH_0131,Houston,2024-12-08,Heater,12.14,16.09
+HH_0072,Phoenix,2024-12-08,Dishwasher,2.71,3.11
+HH_0279,Chicago,2024-12-09,Air Conditioner,13.19,13.92
+HH_0089,Los Angeles,2024-12-11,Dishwasher,1.89,2.35
+HH_0002,Austin,2024-12-12,Microwave,0.52,0.65
+HH_0189,Chicago,2024-12-13,Water Heater,6.64,8.47
+HH_0122,Los Angeles,2024-12-13,Air Conditioner,23.07,24.34
+HH_0134,Houston,2024-12-13,Dishwasher,2.62,3.0
+HH_0169,Los Angeles,2024-12-14,Heater,10.7,17.85
+HH_0218,Chicago,2024-12-14,Heater,8.59,14.44
+HH_0192,Chicago,2024-12-15,Television,0.48,0.64
+HH_0282,Los Angeles,2024-12-16,Computer,1.81,2.01
+HH_0265,San Diego,2024-12-17,Air Conditioner,11.15,14.86
+HH_0159,Phoenix,2024-12-17,Television,0.64,0.87
+HH_0046,Los Angeles,2024-12-18,Microwave,0.86,1.18
+HH_0236,Los Angeles,2024-12-18,Dishwasher,1.56,1.91
+HH_0099,San Antonio,2024-12-20,Computer,1.56,1.86
+HH_0024,Chicago,2024-12-21,Heater,6.99,9.84
+HH_0238,San Antonio,2024-12-21,Air Conditioner,14.86,19.66
+HH_0289,Phoenix,2024-12-22,Microwave,10.24,4.71
+HH_0190,Los Angeles,2024-12-22,Television,0.97,1.3
+HH_0167,Austin,2024-12-22,Water Heater,7.58,9.69
+HH_0208,Los Angeles,2024-12-25,Air Conditioner,16.44,21.22
+HH_0282,Los Angeles,2024-12-25,Refrigerator,4.52,5.78
+HH_0068,Los Angeles,2024-12-25,Dishwasher,0.86,1.01
+HH_0263,Dallas,2024-12-26,Dishwasher,1.97,2.23
+HH_0286,Houston,2024-12-28,Refrigerator,2.6,3.51
+HH_0085,Phoenix,2024-12-28,Dishwasher,3.08,3.93
+HH_0107,San Diego,2024-12-30,Air Conditioner,9.05,10.86
+HH_0041,San Diego,2024-12-31,Lighting,2.38,3.12
+HH_0004,San Diego,2024-12-31,Refrigerator,2.22,3.09
+HH_0128,San Antonio,2024-12-31,Computer,1.92,2.38
+HH_0156,Phoenix,2025-01-01,Washing Machine,2.2,2.78
+HH_0116,San Diego,2025-01-02,Water Heater,9.6,12.41
+HH_0073,Chicago,2025-01-03,Washing Machine,3.22,3.59
+HH_0032,Houston,2025-01-03,Refrigerator,4.95,5.29
+HH_0285,Los Angeles,2025-01-03,Water Heater,7.67,10.29
+HH_0066,Austin,2025-01-04,Computer,0.89,1.13
+HH_0135,New York,2025-01-05,Heater,13.78,23.18
+HH_0198,San Antonio,2025-01-05,Heater,7.94,11.11
+HH_0077,Los Angeles,2025-01-05,Washing Machine,0.92,1.1
+HH_0071,Los Angeles,2025-01-06,Refrigerator,2.5,3.32
+HH_0253,Dallas,2025-01-06,Dishwasher,3.78,4.3
+HH_0112,Los Angeles,2025-01-07,Computer,1.72,2.09
+HH_0291,Houston,2025-01-07,Computer,1.14,1.3
+HH_0259,Dallas,2025-01-07,Dishwasher,1.15,1.29
+HH_0239,San Diego,2025-01-09,Water Heater,7.09,8.81
+HH_0008,New York,2025-01-09,Lighting,1.96,2.32
+HH_0210,San Diego,2025-01-09,Water Heater,7.07,8.97
+HH_0070,San Diego,2025-01-09,Microwave,0.5,0.62
+HH_0194,San Antonio,2025-01-10,Water Heater,5.32,5.93
+HH_0069,Los Angeles,2025-01-10,Microwave,1.49,1.66
+HH_0270,San Antonio,2025-01-10,Heater,12.11,16.36
+HH_0071,Chicago,2025-01-10,Water Heater,6.17,7.0
+HH_0262,San Antonio,2025-01-10,Computer,1.81,2.58
+HH_0242,Phoenix,2025-01-11,Television,0.46,0.49
+HH_0165,Chicago,2025-01-11,Computer,1.37,1.68
+HH_0046,Philadelphia,2025-01-13,Lighting,1.45,1.78
+HH_0140,Chicago,2025-01-13,Heater,14.33,21.74
+HH_0176,Philadelphia,2025-01-13,Air Conditioner,31.44,41.72
+HH_0283,San Diego,2025-01-14,Washing Machine,1.06,1.42
+HH_0258,Dallas,2025-01-14,Refrigerator,2.28,2.41
+HH_0244,Los Angeles,2025-01-14,Air Conditioner,16.3,20.93
+HH_0149,San Diego,2025-01-14,Refrigerator,1.52,2.0
+HH_0239,Dallas,2025-01-15,Computer,1.46,1.68
+HH_0244,Los Angeles,2025-01-15,Lighting,0.97,1.24
+HH_0245,Los Angeles,2025-01-16,Dishwasher,2.29,3.01
+HH_0262,Houston,2025-01-16,Dishwasher,1.26,1.54
+HH_0246,Houston,2025-01-18,Heater,16.46,27.49
+HH_0084,Houston,2025-01-19,Heater,11.14,18.52
+HH_0239,Austin,2025-01-19,Dishwasher,1.26,1.65
+HH_0124,Houston,2025-01-20,Lighting,0.63,0.86
+HH_0179,San Diego,2025-01-21,Refrigerator,1.59,1.78
+HH_0219,Philadelphia,2025-01-23,Washing Machine,1.05,1.25
+HH_0272,New York,2025-01-25,Heater,10.34,14.79
+HH_0294,New York,2025-01-26,Lighting,1.45,1.59
+HH_0202,Dallas,2025-01-26,Water Heater,6.66,7.61
+HH_0004,Austin,2025-01-27,Lighting,2.99,3.47
+HH_0103,Phoenix,2025-01-27,Microwave,1.2,1.68
+HH_0061,San Antonio,2025-01-27,Television,0.36,0.5
+HH_0031,San Antonio,2025-01-28,Dishwasher,1.98,2.16
+HH_0291,Chicago,2025-01-28,Washing Machine,1.35,1.61
+HH_0062,San Antonio,2025-01-30,Computer,2.09,2.43
+HH_0258,Philadelphia,2025-02-01,Air Conditioner,13.8,18.23
+HH_0161,Houston,2025-02-01,Air Conditioner,18.69,22.2
+HH_0062,Philadelphia,2025-02-01,Microwave,0.36,0.38
+HH_0018,Chicago,2025-02-02,Lighting,1.97,2.54
+HH_0278,Los Angeles,2025-02-02,Television,0.39,0.53
+HH_0150,Austin,2025-02-02,Computer,0.38,0.49
+HH_0023,Houston,2025-02-02,Computer,1.63,2.22
+HH_0076,Phoenix,2025-02-03,Computer,1.24,1.7
+HH_0161,Chicago,2025-02-04,Water Heater,8.04,8.96
+HH_0010,New York,2025-02-05,Lighting,0.93,1.07
+HH_0025,Los Angeles,2025-02-05,Television,1.19,1.42
+HH_0231,New York,2025-02-05,Washing Machine,1.85,2.23
+HH_0215,Los Angeles,2025-02-05,Television,0.62,0.83
+HH_0146,Dallas,2025-02-05,Refrigerator,11.16,10.42
+HH_0010,Philadelphia,2025-02-08,Washing Machine,1.06,1.12
+HH_0092,Austin,2025-02-08,Heater,9.83,13.4
+HH_0082,Dallas,2025-02-08,Lighting,1.3,1.8
+HH_0121,Phoenix,2025-02-09,Television,0.78,1.07
+HH_0274,Dallas,2025-02-10,Air Conditioner,24.35,29.38
+HH_0050,Philadelphia,2025-02-10,Heater,15.15,21.52
+HH_0272,San Diego,2025-02-11,Heater,13.53,19.26
+HH_0245,New York,2025-02-12,Computer,1.15,1.51
+HH_0207,Chicago,2025-02-15,Washing Machine,2.19,2.64
+HH_0228,Chicago,2025-02-16,Refrigerator,4.07,4.71
+HH_0163,Philadelphia,2025-02-17,Washing Machine,1.78,2.35
+HH_0226,San Diego,2025-02-17,Refrigerator,15.03,32.58
+HH_0045,San Diego,2025-02-18,Lighting,1.49,1.8
+HH_0107,Austin,2025-02-19,Heater,22.59,34.04
+HH_0090,Austin,2025-02-19,Air Conditioner,16.34,18.8
+HH_0173,Chicago,2025-02-19,Microwave,1.16,1.41
+HH_0273,New York,2025-02-21,Air Conditioner,13.99,18.38
+HH_0047,Philadelphia,2025-02-21,Lighting,0.98,1.31
+HH_0167,Dallas,2025-02-21,Air Conditioner,22.75,26.92
+HH_0203,Houston,2025-02-21,Refrigerator,2.65,3.19
+HH_0103,San Antonio,2025-02-22,Television,0.25,0.28
+HH_0047,San Antonio,2025-02-22,Water Heater,4.62,5.14
+HH_0001,Houston,2025-02-22,Washing Machine,0.79,1.07
+HH_0291,San Diego,2025-02-23,Dishwasher,2.18,2.43
+HH_0281,Houston,2025-02-23,Refrigerator,3.64,3.93
+HH_0050,Houston,2025-02-23,Water Heater,12.74,14.84
+HH_0282,San Diego,2025-02-25,Heater,5.65,8.17
+HH_0161,Austin,2025-02-25,Water Heater,4.44,5.46
+HH_0248,Philadelphia,2025-02-25,Air Conditioner,12.43,13.77
+HH_0066,Los Angeles,2025-02-26,Heater,4.98,7.29
+HH_0100,Chicago,2025-02-26,Air Conditioner,20.24,21.99
+HH_0102,Austin,2025-02-26,Water Heater,5.02,5.93
+HH_0061,San Diego,2025-02-27,Air Conditioner,32.37,41.52
+HH_0221,Phoenix,2025-02-27,Microwave,1.77,2.27
+HH_0192,Philadelphia,2025-02-27,Dishwasher,1.63,1.82
+HH_0232,Houston,2025-02-27,Air Conditioner,19.36,23.48
+HH_0129,Houston,2025-02-28,Microwave,1.03,1.25
+HH_0088,San Antonio,2025-03-01,Washing Machine,0.62,0.66
+HH_0250,New York,2025-03-02,Computer,0.39,0.44
+HH_0168,Chicago,2025-03-02,Refrigerator,4.16,5.12
+HH_0292,Dallas,2025-03-03,Lighting,3.49,4.78
+HH_0201,Philadelphia,2025-03-03,Computer,1.26,1.56
+HH_0223,San Diego,2025-03-03,Refrigerator,1.57,2.18
+HH_0259,San Diego,2025-03-03,Computer,0.62,0.73
+HH_0286,New York,2025-03-05,Heater,16.28,17.42
+HH_0033,Chicago,2025-03-06,Microwave,0.45,0.58
+HH_0155,Phoenix,2025-03-07,Heater,8.39,9.58
+HH_0226,Los Angeles,2025-03-07,Dishwasher,1.93,2.44
+HH_0004,Chicago,2025-03-08,Refrigerator,3.05,3.44
+HH_0265,Houston,2025-03-09,Heater,7.91,8.62
+HH_0203,San Diego,2025-03-10,Dishwasher,1.28,1.76
+HH_0227,Philadelphia,2025-03-14,Heater,14.46,19.46
+HH_0249,Chicago,2025-03-14,Refrigerator,2.49,3.46
+HH_0128,Houston,2025-03-14,Television,0.77,1.05
+HH_0163,Philadelphia,2025-03-14,Microwave,0.86,0.91
+HH_0268,Phoenix,2025-03-15,Computer,0.55,0.61
+HH_0170,Houston,2025-03-16,Refrigerator,2.64,3.52
+HH_0299,Los Angeles,2025-03-16,Water Heater,8.56,11.62
+HH_0064,Houston,2025-03-17,Air Conditioner,8.15,10.75
+HH_0008,New York,2025-03-18,Water Heater,15.05,20.87
+HH_0136,San Antonio,2025-03-19,Lighting,0.68,0.87
+HH_0241,San Diego,2025-03-19,Dishwasher,2.91,3.89
+HH_0221,Dallas,2025-03-19,Air Conditioner,13.21,15.33
+HH_0202,Chicago,2025-03-20,Washing Machine,1.41,1.5
+HH_0084,Houston,2025-03-20,Heater,5.02,5.61
+HH_0161,San Diego,2025-03-21,Air Conditioner,16.22,19.6
+HH_0123,Austin,2025-03-22,Washing Machine,2.1,2.21
+HH_0058,Phoenix,2025-03-24,Microwave,1.01,1.18
+HH_0267,Philadelphia,2025-03-25,Heater,17.51,18.41
+HH_0252,San Antonio,2025-03-26,Dishwasher,3.45,4.17
+HH_0084,Philadelphia,2025-03-28,Washing Machine,3.15,3.51
+HH_0219,Los Angeles,2025-03-29,Dishwasher,1.12,1.18
+HH_0295,New York,2025-03-29,Refrigerator,2.77,3.53
+HH_0196,Houston,2025-03-30,Microwave,1.45,1.86
+HH_0053,Philadelphia,2025-03-31,Dishwasher,3.02,3.85
+HH_0188,San Diego,2025-03-31,Heater,18.27,25.51
+HH_0135,Houston,2025-04-01,Washing Machine,1.77,1.9
+HH_0109,Houston,2025-04-02,Dishwasher,3.74,4.42
+HH_0196,Philadelphia,2025-04-02,Washing Machine,1.3,1.71
+HH_0086,Philadelphia,2025-04-02,Microwave,1.19,1.39
+HH_0087,San Antonio,2025-04-04,Television,0.82,1.02
+HH_0219,New York,2025-04-05,Computer,0.88,1.1
+HH_0217,Philadelphia,2025-04-05,Air Conditioner,10.97,14.43
+HH_0183,Los Angeles,2025-04-06,Heater,10.75,11.96
+HH_0145,Austin,2025-04-06,Water Heater,14.13,17.53
+HH_0236,Phoenix,2025-04-06,Microwave,1.16,1.29
+HH_0290,San Antonio,2025-04-07,Dishwasher,2.58,3.48
+HH_0128,Austin,2025-04-07,Television,1.38,1.74
+HH_0158,Los Angeles,2025-04-07,Computer,0.38,0.49
+HH_0015,Phoenix,2025-04-07,Microwave,1.48,1.94
+HH_0049,Phoenix,2025-04-08,Dishwasher,3.16,4.31
+HH_0280,Dallas,2025-04-10,Air Conditioner,9.06,12.35
+HH_0259,Phoenix,2025-04-10,Water Heater,4.0,5.11
+HH_0035,San Antonio,2025-04-11,Air Conditioner,22.12,29.87
+HH_0160,Los Angeles,2025-04-11,Computer,0.95,1.26
+HH_0038,Houston,2025-04-11,Television,0.27,0.37
+HH_0245,Phoenix,2025-04-11,Heater,15.59,18.05
+HH_0208,Philadelphia,2025-04-12,Water Heater,11.09,13.52
+HH_0126,San Diego,2025-04-12,Lighting,1.04,1.31
+HH_0060,Dallas,2025-04-13,Lighting,1.82,2.26
+HH_0119,Houston,2025-04-14,Heater,16.28,19.02
+HH_0097,Dallas,2025-04-15,Lighting,1.14,1.3
+HH_0173,Dallas,2025-04-16,Lighting,0.92,1.07
+HH_0202,Phoenix,2025-04-16,Lighting,1.14,1.44
+HH_0052,Los Angeles,2025-04-18,Microwave,1.11,1.19
+HH_0100,Houston,2025-04-19,Heater,21.29,29.21
+HH_0022,Dallas,2025-04-19,Air Conditioner,20.71,22.98
+HH_0190,Dallas,2025-04-20,Heater,10.29,13.74
+HH_0051,Chicago,2025-04-20,Washing Machine,1.47,1.97
+HH_0175,Chicago,2025-04-20,Lighting,1.33,1.48
+HH_0067,New York,2025-04-21,Water Heater,4.63,5.25
+HH_0076,Phoenix,2025-04-21,Microwave,0.67,0.8
+HH_0080,San Antonio,2025-04-21,Heater,5.6,7.73
+HH_0088,New York,2025-04-21,Lighting,1.54,1.77
+HH_0208,Los Angeles,2025-04-22,Computer,0.79,0.89
+HH_0176,Philadelphia,2025-04-23,Washing Machine,0.85,0.96
+HH_0111,Philadelphia,2025-04-24,Lighting,2.23,2.59
+HH_0134,Austin,2025-04-25,Water Heater,11.55,12.15
+HH_0238,Houston,2025-04-27,Washing Machine,1.13,1.39
+HH_0115,San Diego,2025-04-28,Water Heater,6.78,8.41
+HH_0112,Austin,2025-04-29,Television,0.68,0.79
+HH_0033,Phoenix,2025-04-29,Microwave,0.67,0.8
+HH_0191,Houston,2025-04-30,Dishwasher,3.12,3.78
+HH_0259,Los Angeles,2025-04-30,Lighting,2.57,3.15
+HH_0240,Dallas,2025-04-30,Refrigerator,1.6,2.07
+HH_0107,Dallas,2025-05-01,Refrigerator,14.81,15.29
+HH_0079,San Antonio,2025-05-02,Washing Machine,2.9,4.04
+HH_0167,New York,2025-05-03,Computer,1.22,1.38
+HH_0251,Chicago,2025-05-06,Air Conditioner,22.09,25.56
+HH_0020,New York,2025-05-06,Water Heater,2.99,4.13
+HH_0279,Austin,2025-05-06,Lighting,1.52,2.12
+HH_0046,San Antonio,2025-05-06,Lighting,2.63,3.08
+HH_0208,Dallas,2025-05-08,Air Conditioner,19.34,22.75
+HH_0206,Austin,2025-05-08,Water Heater,8.36,9.46
+HH_0038,Dallas,2025-05-08,Water Heater,3.94,4.3
+HH_0091,San Diego,2025-05-08,Washing Machine,1.9,2.16
+HH_0266,Austin,2025-05-08,Refrigerator,2.42,2.85
+HH_0239,Phoenix,2025-05-09,Air Conditioner,24.52,33.42
+HH_0076,Dallas,2025-05-10,Dishwasher,2.8,3.36
+HH_0160,Houston,2025-05-11,Air Conditioner,16.9,20.46
+HH_0119,Los Angeles,2025-05-12,Heater,11.99,13.42
+HH_0021,New York,2025-05-13,Water Heater,9.34,10.5
+HH_0291,Houston,2025-05-13,Microwave,0.34,0.36
+HH_0229,Austin,2025-05-14,Computer,1.37,1.78
+HH_0196,Philadelphia,2025-05-14,Microwave,0.81,1.02
+HH_0238,Los Angeles,2025-05-15,Television,0.54,0.68
+HH_0023,San Diego,2025-05-15,Washing Machine,0.73,0.83
+HH_0214,San Antonio,2025-05-16,Lighting,1.1,1.33
+HH_0178,Austin,2025-05-16,Computer,0.96,1.21
+HH_0265,Austin,2025-05-16,Dishwasher,2.83,3.32
+HH_0220,Phoenix,2025-05-16,Heater,15.86,16.69
+HH_0269,Houston,2025-05-17,Refrigerator,3.91,4.87
+HH_0070,New York,2025-05-19,Air Conditioner,22.63,24.07
+HH_0028,New York,2025-05-20,Lighting,3.1,3.88
+HH_0214,San Antonio,2025-05-20,Refrigerator,3.47,4.3
+HH_0227,Houston,2025-05-21,Air Conditioner,23.11,30.73
+HH_0213,Houston,2025-05-22,Television,1.16,1.41
+HH_0184,Chicago,2025-05-23,Washing Machine,1.1,1.36
+HH_0163,San Diego,2025-05-23,Heater,16.89,18.69
+HH_0241,Los Angeles,2025-05-24,Microwave,1.41,1.88
+HH_0229,Philadelphia,2025-05-24,Microwave,1.14,1.28
+HH_0169,Dallas,2025-05-27,Washing Machine,2.2,3.06
+HH_0167,Austin,2025-05-28,Computer,1.67,1.99
+HH_0073,New York,2025-05-28,Microwave,1.09,1.39
+HH_0028,Phoenix,2025-05-29,Water Heater,6.31,6.93
+HH_0093,Chicago,2025-05-29,Microwave,1.42,1.93
+HH_0034,Houston,2025-06-01,Water Heater,7.57,8.31
+HH_0180,Dallas,2025-06-01,Washing Machine,1.05,1.2
+HH_0092,Houston,2025-06-03,Microwave,1.41,1.52
+HH_0133,San Antonio,2025-06-03,Water Heater,33.36,58.15
+HH_0041,New York,2025-06-04,Water Heater,8.12,10.3
+HH_0151,Phoenix,2025-06-04,Television,0.66,0.83
+HH_0228,New York,2025-06-04,Washing Machine,2.43,3.35
+HH_0021,Chicago,2025-06-05,Refrigerator,1.95,2.35
+HH_0120,Austin,2025-06-05,Microwave,0.95,1.15
+HH_0119,Los Angeles,2025-06-05,Water Heater,10.35,14.21
+HH_0289,Houston,2025-06-05,Heater,64.66,63.78
+HH_0290,San Diego,2025-06-06,Heater,15.63,17.0
+HH_0101,New York,2025-06-06,Lighting,1.4,1.69
+HH_0220,Chicago,2025-06-07,Heater,12.83,17.08
+HH_0283,Philadelphia,2025-06-08,Lighting,2.17,2.33
+HH_0169,Chicago,2025-06-09,Washing Machine,1.67,1.93
+HH_0159,Phoenix,2025-06-09,Microwave,0.53,0.64
+HH_0067,San Antonio,2025-06-09,Television,1.2,1.46
+HH_0096,San Diego,2025-06-10,Air Conditioner,9.39,15.68
+HH_0083,Los Angeles,2025-06-10,Dishwasher,2.72,3.72
+HH_0112,San Antonio,2025-06-10,Water Heater,3.22,4.05
+HH_0141,Los Angeles,2025-06-10,Dishwasher,2.15,2.55
+HH_0159,New York,2025-06-10,Lighting,1.51,1.91
+HH_0057,Chicago,2025-06-12,Refrigerator,3.32,4.31
+HH_0139,Houston,2025-06-12,Heater,4.76,6.29
+HH_0278,Los Angeles,2025-06-12,Lighting,3.66,5.11
+HH_0188,Dallas,2025-06-12,Computer,1.96,2.49
+HH_0156,Phoenix,2025-06-13,Lighting,1.21,1.3
+HH_0073,Austin,2025-06-13,Dishwasher,3.62,3.93
+HH_0280,Los Angeles,2025-06-13,Microwave,0.98,1.16
+HH_0296,Chicago,2025-06-15,Television,0.77,1.06
+HH_0118,Phoenix,2025-06-16,Washing Machine,0.87,1.07
+HH_0063,San Antonio,2025-06-16,Microwave,0.92,1.09
+HH_0265,Chicago,2025-06-16,Heater,8.82,10.44
+HH_0177,Austin,2025-06-17,Microwave,0.9,1.04
+HH_0028,Chicago,2025-06-17,Television,0.7,0.85
+HH_0207,Los Angeles,2025-06-17,Computer,1.88,2.04
+HH_0132,Houston,2025-06-19,Dishwasher,2.63,3.23
+HH_0062,Chicago,2025-06-20,Television,0.23,0.28
+HH_0247,Chicago,2025-06-21,Dishwasher,2.85,3.43
+HH_0222,Houston,2025-06-21,Television,0.25,0.29
+HH_0001,Phoenix,2025-06-23,Air Conditioner,29.65,44.87
+HH_0211,San Antonio,2025-06-23,Washing Machine,1.37,1.91
+HH_0167,Dallas,2025-06-24,Television,0.72,0.85
+HH_0031,Chicago,2025-06-24,Lighting,3.3,3.93
+HH_0285,Los Angeles,2025-06-25,Microwave,1.45,1.02
+HH_0039,Dallas,2025-06-25,Television,0.85,1.11
+HH_0098,Dallas,2025-06-25,Computer,0.91,1.08
+HH_0259,Los Angeles,2025-06-26,Dishwasher,3.05,3.76
+HH_0205,New York,2025-06-27,Lighting,2.12,2.79
+HH_0003,Chicago,2025-06-27,Air Conditioner,9.45,13.04
+HH_0199,San Antonio,2025-06-28,Air Conditioner,18.28,29.71
+HH_0090,San Diego,2025-06-30,Air Conditioner,13.15,21.8
+HH_0235,Chicago,2025-06-30,Water Heater,11.01,14.75
+HH_0227,Houston,2025-07-01,Dishwasher,2.38,3.1
+HH_0084,San Diego,2025-07-01,Water Heater,8.19,9.37
+HH_0230,Chicago,2025-07-01,Television,0.25,0.32
+HH_0062,San Antonio,2025-07-02,Microwave,1.55,1.92
+HH_0293,Austin,2025-07-03,Air Conditioner,13.91,18.48
+HH_0255,Chicago,2025-07-03,Lighting,0.46,0.56
+HH_0109,San Diego,2025-07-03,Heater,10.66,14.4
+HH_0027,Chicago,2025-07-03,Refrigerator,4.05,4.41
+HH_0047,Philadelphia,2025-07-04,Television,0.31,0.39
+HH_0276,Chicago,2025-07-05,Refrigerator,3.1,4.31
+HH_0227,Los Angeles,2025-07-06,Air Conditioner,27.07,44.36
+HH_0242,San Diego,2025-07-08,Television,0.54,0.69
+HH_0113,San Diego,2025-07-08,Refrigerator,3.32,4.54
+HH_0191,Los Angeles,2025-07-09,Dishwasher,2.15,2.53
+HH_0135,Los Angeles,2025-07-10,Air Conditioner,11.67,19.13
+HH_0225,San Antonio,2025-07-11,Television,0.59,0.69
+HH_0107,New York,2025-07-11,Dishwasher,2.27,3.1
+HH_0143,Philadelphia,2025-07-11,Air Conditioner,18.73,31.13
+HH_0128,San Antonio,2025-07-12,Dishwasher,2.44,3.41
+HH_0234,San Antonio,2025-07-12,Computer,1.17,1.3
+HH_0177,Phoenix,2025-07-14,Dishwasher,1.35,1.42
+HH_0262,Los Angeles,2025-07-14,Lighting,11.19,14.9
+HH_0290,Houston,2025-07-14,Heater,20.95,28.97
+HH_0002,Chicago,2025-07-14,Refrigerator,1.97,2.6
+HH_0253,Phoenix,2025-07-14,Television,1.34,1.86
+HH_0199,San Antonio,2025-07-14,Refrigerator,3.97,5.37
+HH_0236,Philadelphia,2025-07-17,Dishwasher,3.1,4.19
+HH_0006,Austin,2025-07-18,Heater,11.62,14.56
+HH_0173,New York,2025-07-21,Washing Machine,2.72,3.72
+HH_0128,San Antonio,2025-07-21,Dishwasher,1.71,2.17
+HH_0284,Phoenix,2025-07-21,Water Heater,4.69,5.21
+HH_0023,New York,2025-07-21,Water Heater,8.58,9.13
+HH_0002,Phoenix,2025-07-22,Water Heater,6.3,7.08
+HH_0278,Chicago,2025-07-22,Lighting,1.45,1.53
+HH_0223,Dallas,2025-07-22,Television,1.2,1.6
+HH_0285,New York,2025-07-24,Lighting,2.14,2.98
+HH_0262,New York,2025-07-25,Microwave,1.18,1.59
+HH_0105,Chicago,2025-07-25,Refrigerator,3.54,3.83
+HH_0297,Los Angeles,2025-07-25,Water Heater,15.57,16.81
+HH_0264,Philadelphia,2025-07-26,Microwave,1.01,1.37
+HH_0185,San Antonio,2025-07-27,Washing Machine,2.14,2.37
+HH_0048,San Antonio,2025-07-27,Computer,1.46,1.8
+HH_0140,Los Angeles,2025-07-28,Microwave,0.5,0.68
+HH_0174,San Diego,2025-07-28,Television,0.77,0.9
+HH_0264,New York,2025-07-29,Water Heater,11.62,12.34
+HH_0057,San Antonio,2025-07-29,Microwave,0.62,0.69
+HH_0103,Dallas,2025-07-29,Heater,7.07,8.81
+HH_0126,New York,2025-07-29,Air Conditioner,79.37,144.83
+HH_0209,Chicago,2025-07-30,Computer,0.55,0.65
+HH_0075,Los Angeles,2025-07-31,Air Conditioner,15.21,24.97
+HH_0098,Austin,2025-07-31,Microwave,0.61,0.73
+HH_0142,Dallas,2025-08-01,Refrigerator,1.89,2.13
+HH_0027,Phoenix,2025-08-02,Computer,1.63,2.12
+HH_0049,Austin,2025-08-02,Microwave,0.54,0.61
+HH_0150,San Diego,2025-08-03,Water Heater,12.72,16.32
+HH_0300,Houston,2025-08-04,Washing Machine,1.84,2.02
+HH_0198,Houston,2025-08-04,Dishwasher,3.5,4.84
+HH_0290,Houston,2025-08-04,Computer,0.55,0.77
+HH_0226,Los Angeles,2025-08-05,Washing Machine,1.04,1.14
+HH_0032,Austin,2025-08-06,Air Conditioner,31.95,44.2
+HH_0160,New York,2025-08-07,Dishwasher,1.4,1.66
+HH_0204,Dallas,2025-08-07,Microwave,0.52,0.65
+HH_0171,San Diego,2025-08-07,Microwave,0.29,0.39
+HH_0291,Los Angeles,2025-08-08,Lighting,2.44,3.11
+HH_0176,Chicago,2025-08-08,Air Conditioner,32.17,56.97
+HH_0168,Chicago,2025-08-11,Microwave,0.43,0.51
+HH_0254,San Diego,2025-08-12,Microwave,1.53,2.11
+HH_0124,Phoenix,2025-08-12,Computer,0.35,0.43
+HH_0049,Houston,2025-08-12,Television,1.17,1.48
+HH_0234,Dallas,2025-08-12,Television,0.46,0.5
+HH_0269,Phoenix,2025-08-12,Refrigerator,5.23,6.85
+HH_0103,Austin,2025-08-12,Dishwasher,1.74,1.97
+HH_0270,New York,2025-08-14,Dishwasher,1.4,1.8
+HH_0222,Philadelphia,2025-08-14,Television,0.3,0.33
+HH_0232,Dallas,2025-08-14,Computer,2.18,2.54
+HH_0194,San Antonio,2025-08-15,Microwave,1.74,2.13
+HH_0086,San Antonio,2025-08-15,Air Conditioner,19.7,32.15
+HH_0098,New York,2025-08-16,Dishwasher,1.44,1.64
+HH_0220,Chicago,2025-08-16,Heater,16.91,19.99
+HH_0205,Chicago,2025-08-17,Television,0.33,0.36
+HH_0220,Dallas,2025-08-17,Computer,0.59,0.67
+HH_0089,San Diego,2025-08-19,Television,1.29,1.5
+HH_0013,Dallas,2025-08-20,Television,0.22,0.24
+HH_0154,Phoenix,2025-08-20,Heater,13.42,14.81
+HH_0016,Houston,2025-08-21,Television,0.91,1.12
+HH_0020,Austin,2025-08-21,Water Heater,75.86,72.26
+HH_0231,Philadelphia,2025-08-21,Air Conditioner,142.76,110.83
+HH_0194,Chicago,2025-08-22,Lighting,0.78,1.0
+HH_0078,Austin,2025-08-23,Television,0.85,1.01
+HH_0032,San Antonio,2025-08-23,Computer,0.73,0.88
+HH_0181,Dallas,2025-08-24,Television,0.43,0.47
+HH_0198,San Antonio,2025-08-24,Water Heater,10.41,11.88
+HH_0230,Houston,2025-08-26,Air Conditioner,20.86,35.74
+HH_0077,Chicago,2025-08-26,Microwave,0.3,0.38
+HH_0127,Dallas,2025-08-27,Television,1.53,1.12
+HH_0231,New York,2025-08-27,Lighting,2.08,2.65
+HH_0151,Chicago,2025-08-29,Heater,13.7,16.99
+HH_0113,Los Angeles,2025-08-29,Microwave,0.6,0.7
+HH_0086,Chicago,2025-08-29,Microwave,1.36,1.6
+HH_0283,Los Angeles,2025-08-31,Microwave,6.5,4.0
+HH_0241,New York,2025-09-01,Heater,8.11,9.87
+HH_0132,Philadelphia,2025-09-02,Washing Machine,2.5,3.28
+HH_0068,Philadelphia,2025-09-03,Water Heater,10.86,14.55
+HH_0052,New York,2025-09-03,Heater,4.96,6.22
+HH_0102,Los Angeles,2025-09-04,Washing Machine,0.9,1.16
+HH_0123,Chicago,2025-09-05,Water Heater,2.71,2.94
+HH_0263,New York,2025-09-06,Television,0.35,0.43
+HH_0146,Phoenix,2025-09-07,Television,0.78,1.0
+HH_0144,Chicago,2025-09-07,Dishwasher,3.06,3.42
+HH_0045,New York,2025-09-07,Computer,1.12,1.4
+HH_0090,Los Angeles,2025-09-08,Washing Machine,1.32,1.72
+HH_0069,Houston,2025-09-08,Washing Machine,2.92,3.8
+HH_0173,New York,2025-09-09,Washing Machine,1.68,1.77
+HH_0114,San Antonio,2025-09-09,Microwave,0.57,0.78
+HH_0103,New York,2025-09-09,Microwave,0.86,1.14
+HH_0178,Dallas,2025-09-09,Computer,0.78,0.83
+HH_0295,Philadelphia,2025-09-10,Refrigerator,1.84,2.04
+HH_0254,San Antonio,2025-09-10,Microwave,0.7,0.86
+HH_0044,Chicago,2025-09-11,Dishwasher,1.36,1.87
+HH_0154,Philadelphia,2025-09-11,Television,1.01,1.29
+HH_0127,New York,2025-09-11,Lighting,2.02,2.63
+HH_0239,Austin,2025-09-12,Air Conditioner,19.91,35.64
+HH_0013,Houston,2025-09-12,Dishwasher,3.31,4.26
+HH_0285,Austin,2025-09-13,Refrigerator,2.34,3.05
+HH_0106,San Diego,2025-09-13,Television,0.37,0.46
+HH_0017,New York,2025-09-13,Dishwasher,0.91,1.07
+HH_0185,San Antonio,2025-09-13,Computer,1.77,2.42
+HH_0120,Los Angeles,2025-09-14,Television,0.74,0.82
+HH_0228,Philadelphia,2025-09-14,Refrigerator,2.23,2.42
+HH_0043,Los Angeles,2025-09-14,Lighting,0.89,1.11
+HH_0222,Dallas,2025-09-15,Air Conditioner,17.59,23.67
+HH_0182,San Antonio,2025-09-16,Microwave,1.26,1.46
+HH_0201,San Diego,2025-09-17,Television,1.17,1.62
+HH_0190,Philadelphia,2025-09-19,Computer,0.79,0.94
+HH_0270,New York,2025-09-19,Lighting,1.07,1.41
+HH_0120,New York,2025-09-19,Lighting,0.61,0.78
+HH_0132,Houston,2025-09-20,Refrigerator,2.55,2.79
+HH_0200,Houston,2025-09-21,Television,0.99,1.26
+HH_0147,San Antonio,2025-09-21,Water Heater,7.03,8.21
+HH_0265,Philadelphia,2025-09-21,Air Conditioner,12.01,15.79
+HH_0112,Houston,2025-09-22,Television,0.71,0.79
+HH_0004,New York,2025-09-23,Dishwasher,2.01,2.28
+HH_0017,Chicago,2025-09-23,Heater,8.3,10.3
+HH_0110,Philadelphia,2025-09-23,Water Heater,9.86,12.42
+HH_0285,Philadelphia,2025-09-24,Microwave,1.47,1.54
+HH_0026,Chicago,2025-09-26,Computer,1.21,1.56
+HH_0021,Chicago,2025-09-27,Water Heater,8.8,11.94
+HH_0264,Houston,2025-09-28,Washing Machine,1.44,1.58
+HH_0024,Austin,2025-09-28,Microwave,1.17,1.6
+HH_0039,New York,2025-09-28,Television,1.31,1.66
+HH_0188,Houston,2025-09-29,Washing Machine,0.95,1.12
+HH_0250,San Antonio,2025-09-29,Heater,11.88,14.4
+HH_0170,Los Angeles,2025-09-30,Heater,7.73,9.76
+HH_0121,New York,2025-10-01,Television,0.23,0.27
+HH_0182,Chicago,2025-10-02,Water Heater,2.97,3.87
+HH_0278,Houston,2025-10-02,Refrigerator,2.53,3.24
+HH_0116,Austin,2025-10-03,Air Conditioner,24.68,26.2
+HH_0091,Philadelphia,2025-10-03,Heater,11.35,15.36
+HH_0281,New York,2025-10-04,Dishwasher,4.21,4.86
+HH_0299,San Antonio,2025-10-07,Water Heater,7.83,8.47
+HH_0165,Philadelphia,2025-10-09,Washing Machine,2.12,2.9
+HH_0112,New York,2025-10-11,Television,0.37,0.51
+HH_0209,Dallas,2025-10-13,Refrigerator,3.11,3.88
+HH_0120,Philadelphia,2025-10-13,Television,0.64,0.71
+HH_0104,Los Angeles,2025-10-14,Water Heater,2.97,4.01
+HH_0155,New York,2025-10-16,Microwave,0.74,0.96
+HH_0028,Austin,2025-10-16,Television,1.0,1.37
+HH_0072,Austin,2025-10-17,Computer,1.62,1.95
+HH_0247,Chicago,2025-10-17,Dishwasher,3.68,4.31
+HH_0168,Houston,2025-10-18,Computer,1.5,1.68
+HH_0283,San Diego,2025-10-19,Water Heater,3.63,4.0
+HH_0177,Houston,2025-10-19,Refrigerator,3.34,4.29
+HH_0233,San Antonio,2025-10-20,Washing Machine,1.39,1.72
+HH_0173,Los Angeles,2025-10-21,Dishwasher,2.14,2.26
+HH_0187,Philadelphia,2025-10-21,Washing Machine,2.25,2.94
+HH_0191,Austin,2025-10-22,Heater,8.26,10.41
+HH_0182,San Diego,2025-10-22,Television,0.8,1.01
+HH_0055,Chicago,2025-10-22,Lighting,2.76,3.79
+HH_0126,San Antonio,2025-10-23,Heater,16.45,21.13
+HH_0122,New York,2025-10-23,Dishwasher,1.77,2.29
+HH_0240,Chicago,2025-10-24,Water Heater,7.52,8.0
+HH_0088,New York,2025-10-24,Heater,18.73,23.1
+HH_0092,Austin,2025-10-24,Refrigerator,2.34,2.75
+HH_0251,Chicago,2025-10-25,Heater,8.79,10.94
+HH_0126,New York,2025-10-25,Lighting,2.79,3.38
+HH_0107,Los Angeles,2025-10-28,Television,0.39,0.45
+HH_0036,Chicago,2025-10-28,Air Conditioner,26.14,35.58
+HH_0249,Dallas,2025-10-28,Heater,8.51,11.87
+HH_0106,Los Angeles,2025-10-31,Air Conditioner,8.83,10.63
+HH_0154,Dallas,2025-11-01,Washing Machine,1.94,2.22
+HH_0214,Austin,2025-11-03,Heater,12.22,16.83
+HH_0252,San Diego,2025-11-04,Heater,5.85,7.56
+HH_0120,New York,2025-11-04,Microwave,1.47,1.75
+HH_0184,San Diego,2025-11-04,Water Heater,12.45,15.67
+HH_0199,San Antonio,2025-11-04,Microwave,0.77,1.06
+HH_0161,Houston,2025-11-05,Refrigerator,2.95,3.99
+HH_0120,Philadelphia,2025-11-06,Microwave,0.88,1.19
+HH_0204,New York,2025-11-07,Lighting,1.21,1.65
+HH_0015,San Antonio,2025-11-07,Water Heater,7.82,8.81
+HH_0069,Phoenix,2025-11-08,Washing Machine,2.0,2.64
+HH_0055,Los Angeles,2025-11-09,Air Conditioner,20.62,27.26
+HH_0089,Austin,2025-11-09,Computer,1.06,1.39
+HH_0069,Philadelphia,2025-11-10,Refrigerator,3.7,4.19
+HH_0297,New York,2025-11-10,Washing Machine,1.86,2.2
+HH_0075,San Diego,2025-11-10,Heater,7.76,8.21
+HH_0126,Phoenix,2025-11-11,Refrigerator,2.6,3.4
+HH_0063,Dallas,2025-11-13,Water Heater,6.33,8.78
+HH_0296,Austin,2025-11-14,Refrigerator,2.27,3.12
+HH_0126,Los Angeles,2025-11-14,Microwave,0.95,1.26
+HH_0210,Austin,2025-11-14,Water Heater,5.96,6.62
+HH_0061,Philadelphia,2025-11-16,Washing Machine,2.96,3.15
+HH_0172,San Antonio,2025-11-17,Microwave,0.72,0.98
+HH_0112,Chicago,2025-11-18,Water Heater,10.88,13.64
+HH_0234,Philadelphia,2025-11-19,Washing Machine,12.27,12.06
+HH_0289,Houston,2025-11-19,Lighting,1.82,2.47
+HH_0259,New York,2025-11-20,Heater,6.91,9.18
+HH_0204,San Diego,2025-11-20,Lighting,2.0,2.41
+HH_0273,Chicago,2025-11-21,Air Conditioner,17.12,22.11
+HH_0132,San Diego,2025-11-21,Lighting,1.48,1.58
+HH_0178,Chicago,2025-11-21,Air Conditioner,20.54,26.28
+HH_0160,San Diego,2025-11-22,Water Heater,6.25,7.17
+HH_0095,Dallas,2025-11-22,Air Conditioner,23.36,28.07
+HH_0002,Phoenix,2025-11-22,Microwave,0.48,0.56
+HH_0298,Houston,2025-11-23,Lighting,4.12,5.54
+HH_0173,Houston,2025-11-23,Television,0.32,0.43
+HH_0086,Phoenix,2025-11-23,Water Heater,13.67,14.78
+HH_0104,Austin,2025-11-23,Heater,10.24,12.79
+HH_0087,Philadelphia,2025-11-24,Lighting,0.9,1.22
+HH_0083,Austin,2025-11-26,Washing Machine,0.97,1.22
+HH_0128,San Antonio,2025-11-27,Washing Machine,1.98,2.67
+HH_0194,Chicago,2025-11-28,Television,0.66,0.8
+HH_0163,Phoenix,2025-11-28,Air Conditioner,17.83,20.96
+HH_0238,Austin,2025-11-29,Refrigerator,3.12,4.25
+HH_0123,Phoenix,2025-11-29,Lighting,0.92,1.03
+HH_0042,Phoenix,2025-11-30,Water Heater,6.14,7.45
+HH_0145,Dallas,2025-11-30,Television,1.01,1.37
+HH_0012,Dallas,2025-11-30,Air Conditioner,7.61,8.0
+HH_0026,Houston,2025-12-01,Computer,1.15,1.59
+HH_0103,Houston,2025-12-01,Lighting,0.45,0.63
+HH_0119,San Diego,2025-12-01,Air Conditioner,26.29,35.79
+HH_0150,Dallas,2025-12-01,Dishwasher,0.78,1.08
+HH_0187,New York,2025-12-02,Microwave,0.89,1.01
+HH_0001,Dallas,2025-12-02,Heater,9.51,13.03
+HH_0087,San Diego,2025-12-03,Air Conditioner,6.93,7.63
+HH_0079,San Diego,2025-12-03,Computer,0.55,0.66
+HH_0231,Houston,2025-12-03,Water Heater,9.7,12.32
+HH_0065,Houston,2025-12-04,Dishwasher,1.66,1.84
+HH_0090,San Antonio,2025-12-04,Microwave,0.42,0.54
+HH_0090,Los Angeles,2025-12-04,Refrigerator,4.6,6.13
+HH_0016,Los Angeles,2025-12-05,Refrigerator,2.01,2.36
+HH_0147,San Antonio,2025-12-05,Air Conditioner,12.64,14.0
+HH_0265,Los Angeles,2025-12-08,Microwave,1.32,1.74
+HH_0150,Phoenix,2025-12-09,Computer,0.66,0.79
+HH_0173,Austin,2025-12-10,Refrigerator,3.16,3.79
+HH_0127,Phoenix,2025-12-11,Lighting,3.08,4.09
+HH_0047,Phoenix,2025-12-11,Dishwasher,1.61,1.89
+HH_0005,San Antonio,2025-12-12,Lighting,2.36,2.83
+HH_0138,Dallas,2025-12-12,Television,0.95,1.01
+HH_0290,Houston,2025-12-12,Microwave,1.54,1.71
+HH_0113,Philadelphia,2025-12-14,Lighting,2.2,2.72
+HH_0138,Phoenix,2025-12-14,Dishwasher,1.3,1.54
+HH_0276,Los Angeles,2025-12-14,Dishwasher,2.34,2.87
+HH_0023,San Diego,2025-12-16,Air Conditioner,10.73,12.63
+HH_0117,Phoenix,2025-12-16,Television,0.92,1.03
+HH_0057,Philadelphia,2025-12-17,Water Heater,9.85,11.13
+HH_0108,San Antonio,2025-12-17,Dishwasher,0.83,1.07
+HH_0076,Dallas,2025-12-18,Computer,0.92,1.27
+HH_0195,Los Angeles,2025-12-18,Water Heater,11.57,12.62
+HH_0001,Chicago,2025-12-20,Refrigerator,1.99,2.18
+HH_0164,Chicago,2025-12-20,Air Conditioner,10.13,12.11
+HH_0025,Houston,2025-12-20,Refrigerator,20.97,13.07
+HH_0057,Dallas,2025-12-21,Heater,7.76,11.95
+HH_0203,Dallas,2025-12-21,Microwave,0.76,0.99
+HH_0249,Los Angeles,2025-12-22,Television,1.06,1.18
+HH_0107,San Antonio,2025-12-22,Television,0.96,1.26
+HH_0107,Phoenix,2025-12-24,Air Conditioner,21.61,30.14
+HH_0050,Dallas,2025-12-26,Washing Machine,0.96,1.1
+HH_0283,Austin,2025-12-27,Washing Machine,1.63,2.15
+HH_0276,Los Angeles,2025-12-28,Heater,15.99,22.27
+HH_0047,Chicago,2025-12-29,Computer,1.02,1.16
+HH_0021,Houston,2025-12-29,Microwave,0.41,0.43
+HH_0054,San Diego,2025-12-30,Heater,8.73,13.93
+HH_0133,Dallas,2025-12-30,Lighting,2.13,2.54
+HH_0278,Philadelphia,2025-12-30,Dishwasher,1.86,2.37
+HH_0150,New York,2025-12-30,Air Conditioner,16.31,19.67

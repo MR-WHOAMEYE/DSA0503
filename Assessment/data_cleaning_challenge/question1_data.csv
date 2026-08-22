@@ -1,0 +1,11 @@
+CustomerID,CustomerName,Gender,Age,ProductCategory,Quantity,UnitPrice,PurchaseDate,City
+C101,Raj Kumar,Male,28,Electronics,2,15000 INR,10-01-2025,Chennai
+C102,Priya S,Female,35,Fashion,3,1200 INR,11-01-2025,chennai
+C103,Arun V,Male,150,Electronics,1,300 USD,12-01-2025,CHENNAI
+C104,Kavya R,Female,0,Grocery,-2,800 INR,15-01-2025,Coimbatore
+C105,Rahul P,Male,42,Fashion,5,2500 INR,18-01-2025,Madurai
+C105,Rahul P,Male,42,Fashion,5,2500 INR,18-01-2025,Madurai
+NULL,Sneha M,Female,30,Electronics,2,450 USD,05-02-2025,Trichy
+C107,Deepak N,Male,,Grocery,3,600 INR,07-02-2025,Tiruchirappalli
+C108,Meena K,Female,27,Fashion,1,1800 INR,2025-13-01,Salem
+C109,John D,Male,31,Electronics,4,250 EUR,15-02-2025,Chennai

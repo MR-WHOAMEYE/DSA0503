@@ -1,0 +1,11 @@
+SensorID,Timestamp,VehicleCount,AverageSpeed,TrafficSignalStatus,RoadName,WeatherCondition
+S101,01-01-2025 08:00,120,45,Green,Anna Salai,Sunny
+S102,01-01-2025 08:05,135,52,Red,anna salai,Sunny
+S103,01-01-2025 08:10,-50,48,Green,ANNA SALAI,Cloudy
+S104,01-01-2025 08:15,140,350,Yellow,GST Road,Rainy
+S105,NULL,110,42,Green,GST ROAD,Sunny
+S106,01-01-2025 08:25,130,46,Red,OMR,NULL
+S106,01-01-2025 08:25,130,46,Red,OMR,NULL
+S107,01-01-2025 08:30,150,55,Green,Old Mahabalipuram Road,Sunny
+S10A,01-01-2025 08:35,145,53,Green,OMR,Cloudy
+S109,01-01-2025 08:40,138,50,Green,GST Road,Rainy
