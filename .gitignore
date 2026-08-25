@@ -1,3 +1,18 @@
 qp/
 .ipynb_checkpoints/
 
+# Python caches and generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
